@@ -48,7 +48,8 @@ definition or saved result changed. `docs/verification.md` has the evidence.
 * New `tests/test_config.py` (configurations, protocols, default selector) and
   `tests/test_results.py` (checksums of every saved result file; stage 6 pilot
   re-scored from saved predictions; stage 10 recall and gain from saved
-  per-frame rows; stage 11 AP from saved match tables; official scores; stage 12
+  per-frame rows; stage 11 AP from saved match tables, to rtol 1e-12 because pandas 2.2 and 3.1
+  differ in the last bit; official scores; stage 12
   latency tables).
 * New `scripts/selection_digests.py` compares selector and metric outputs of
   two source trees; `scripts/verify_selection.py` replays the default selectors

@@ -12,9 +12,13 @@ No GPU was used.
 | Bundle `8fa9ca19`, Colab-like environment without nuscenes-devkit | 458 passed, 1 skipped |
 | Bundle `8fa9ca19`, with nuscenes-devkit 1.2.0 installed | 459 passed |
 | Cleaned source, with nuscenes-devkit 1.2.0 installed | 471 passed |
+| Cleaned source `9f3806a`, Colab CPU runtime (pandas 2.2, no devkit) | 470 passed, 1 skipped |
 
 The skipped test compares `evaluation.py` with the devkit's own AP code and
-needs nuscenes-devkit. No test was removed or loosened. The 12 new tests are
+needs nuscenes-devkit. No original test was removed or loosened. One new test, the stage 11 AP
+recompute, compares with `rtol=1e-12` instead of exactly: pandas 2.2 (Colab)
+sums the seed means in a different order from pandas 3.1 and one value
+differs in the 16th digit. Adi approved this on 2026-12-05. The 12 new tests are
 in `tests/test_config.py` and `tests/test_results.py`. Environment: Python
 3.13, NumPy 2.5, SciPy 1.18, pandas 3.1, PyTorch 2.15 (CPU).
 
