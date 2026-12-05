@@ -1,8 +1,14 @@
-"""Held-out pilot metrics and the separate official split-level evaluation."""
+"""Pilot detection metrics and the wrapper around the official nuScenes devkit.
+
+The pilot matcher counts TP/FP/FN at one operating point (score >= 0.30,
+centre distance < 2 m). It is used for the two-class car and pedestrian
+comparisons of stages 6-10 and is not comparable with official mAP or NDS,
+which only official() reports. evaluation.py holds the threshold-free AP.
+"""
 import numpy as np
 from scipy.spatial.transform import Rotation
 
-from .contracts import CLASSES, VAL
+from .contracts import CLASSES, VAL, read_json
 from .data import pose
 
 RANGES = dict.fromkeys(("car", "truck", "bus", "trailer", "construction_vehicle"), 50)
@@ -12,6 +18,7 @@ DEFAULT_ATTR = dict(car="vehicle.parked", truck="vehicle.parked", trailer="vehic
                     construction_vehicle="vehicle.parked", bus="vehicle.moving",
                     pedestrian="pedestrian.moving", bicycle="cycle.without_rider",
                     motorcycle="cycle.without_rider", barrier="", traffic_cone="")
+
 
 def attribute(label, speed):
     if speed > 0.2:
@@ -25,6 +32,7 @@ def attribute(label, speed):
         return "vehicle.stopped"
     return DEFAULT_ATTR[label]
 
+
 def validate_predictions(boxes, scores, labels):
     n = len(boxes)
     if boxes.shape != (n, 9) or scores.shape != (n,) or labels.shape != (n,):
@@ -34,7 +42,14 @@ def validate_predictions(boxes, scores, labels):
             labels.dtype.kind not in "iu" or np.any((labels < 0) | (labels >= len(CLASSES)))):
         raise ValueError("Invalid detector output")
 
+
 def global_predictions(token, boxes, scores, labels, global_from_lidar, ego_from_lidar):
+    """Convert CenterPoint LiDAR-frame boxes into nuScenes result records in global coordinates.
+
+    Boxes are [x, y, z_bottom, dx, dy, dz, yaw, vx, vy]; nuScenes expects box
+    centres and sizes as [width, length, height]. Boxes beyond the class range
+    from the ego vehicle are dropped, as the devkit does.
+    """
     validate_predictions(boxes, scores, labels)
     result = []
     for box, score, label_id in zip(boxes, scores, labels):
@@ -47,11 +62,12 @@ def global_predictions(token, boxes, scores, labels, global_from_lidar, ego_from
         world = global_from_lidar[:3, :3] @ center + global_from_lidar[:3, 3]
         orientation = Rotation.from_matrix(global_from_lidar[:3, :3]) * Rotation.from_euler("z", box[6])
         vel = global_from_lidar[:3, :3] @ np.array([box[7], box[8], 0.])
-        result.append(dict(sample_token=token, translation=world.tolist(), size=box[[4,3,5]].tolist(),
+        result.append(dict(sample_token=token, translation=world.tolist(), size=box[[4, 3, 5]].tolist(),
                            rotation=np.roll(orientation.as_quat(), 1).tolist(), velocity=vel[:2].tolist(),
                            detection_name=name, detection_score=float(score),
                            attribute_name=attribute(name, np.linalg.norm(vel[:2]))))
     return result
+
 
 def ground_truth(data, token, scenes=VAL, boxes=False):
     # Callers name the scenes they are allowed to score; boxes=True adds the box geometry.
@@ -71,6 +87,7 @@ def ground_truth(data, token, scenes=VAL, boxes=False):
                 record.update(translation=ann["translation"], size=ann["size"], rotation=ann["rotation"])
             result.append(record)
     return result
+
 
 def pilot_metrics(preds, gt, score_threshold=0.30, match_m=2.0):
     """Class-aware score-greedy one-to-one matching per sample, horizontal global meters."""
@@ -100,21 +117,23 @@ def pilot_metrics(preds, gt, score_threshold=0.30, match_m=2.0):
             key = "0-20m" if g["distance"] < 20 else ("20-40m" if g["distance"] < 40 else "40m+")
             distance[key][0] += int(j in used)
             distance[key][1] += 1
+
     def stats(v):
         tp, fp, fn = map(int, v)
-        return dict(tp=tp, fp=fp, fn=fn, precision=tp/(tp+fp) if tp+fp else None,
-                    recall=tp/(tp+fn) if tp+fn else None)
+        return dict(tp=tp, fp=fp, fn=fn, precision=tp / (tp + fp) if tp + fp else None,
+                    recall=tp / (tp + fn) if tp + fn else None)
     return dict(frames=len(gt), score_threshold=score_threshold, match_distance_m=match_m,
                 overall=stats(np.sum(list(counts.values()), axis=0)),
-                per_class={k:stats(v) for k,v in counts.items()},
-                gt_distance={k:dict(matched=m, total=n, recall=m/n if n else None)
-                             for k,(m,n) in distance.items()})
+                per_class={k: stats(v) for k, v in counts.items()},
+                gt_distance={k: dict(matched=m, total=n, recall=m / n if n else None)
+                             for k, (m, n) in distance.items()})
+
 
 def official(data, results, out):
+    """Official mAP and NDS for a results.json covering every mini_val sample (detector env only)."""
     from nuscenes import NuScenes
     from nuscenes.eval.detection.config import config_factory
     from nuscenes.eval.detection.evaluate import NuScenesEval
-    from .contracts import read_json
     expected = set(data.tokens(VAL))
     if set(read_json(results)["results"]) != expected:
         raise ValueError("Official evaluation requires every mini_val token, including scene starts")
@@ -123,4 +142,4 @@ def official(data, results, out):
                              eval_set="mini_val", output_dir=str(out), verbose=False)
     evaluator.main(plot_examples=0, render_curves=False)
     summary = read_json(out / "metrics_summary.json")
-    return {"mAP":summary["mean_ap"], "NDS":summary["nd_score"]}
+    return {"mAP": summary["mean_ap"], "NDS": summary["nd_score"]}

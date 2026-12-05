@@ -1,4 +1,12 @@
-"""Bounded multi-scale PointNet abstraction with three-anchor feature propagation."""
+"""PointNet++-inspired point scorer used by the learned and hybrid selectors.
+
+One set-abstraction level on at most 8,192 anchors (one per occupied 0.8 m
+voxel), with two ball-query scales (0.8 m / 16 neighbours and 2.4 m / 32),
+followed by feature propagation from the three nearest anchors and a per-point
+MLP. It is trained to predict whether a current-sweep point lies inside an
+annotated box (see train.py). This is a research baseline: it ranks points
+well below the rule-based selectors and is not part of the default pipeline.
+"""
 from dataclasses import dataclass
 
 import numpy as np
@@ -7,6 +15,7 @@ import torch
 from torch import nn
 
 from .contracts import check_cloud, ranked_indices
+
 
 @dataclass(frozen=True)
 class Geometry:
@@ -23,7 +32,10 @@ class Geometry:
                 min(self.query_chunk, self.anchor_chunk) < 1):
             raise ValueError("Invalid grouping parameters")
 
+
 class Neighborhoods:
+    """Anchor points and KD-trees for grouping and interpolation on one cloud."""
+
     def __init__(self, points, cfg):
         check_cloud(points)
         if not len(points):
@@ -44,7 +56,7 @@ class Neighborhoods:
         anchors = self.anchors[start:stop]
         radius = self.cfg.radii[scale]
         k = self.cfg.neighbors[scale]
-        dist, rows = self.raw_tree.query(anchors, k=list(range(1, k+1)), distance_upper_bound=radius)
+        dist, rows = self.raw_tree.query(anchors, k=list(range(1, k + 1)), distance_upper_bound=radius)
         valid = np.isfinite(dist)
         group = self.points[np.where(valid, rows, 0), :4].copy()
         group[:, :, :3] = (group[:, :, :3] - anchors[:, None, :]) / radius
@@ -53,7 +65,7 @@ class Neighborhoods:
 
     def interpolation(self, xyz):
         k = min(3, len(self.anchors))
-        dist, indices = self.anchor_tree.query(xyz, k=list(range(1, k+1)))
+        dist, indices = self.anchor_tree.query(xyz, k=list(range(1, k + 1)))
         # Exact hits copy that representative, including when there is just one anchor.
         exact = dist == 0
         weights = 1 / np.maximum(dist, 1e-10)
@@ -61,12 +73,15 @@ class Neighborhoods:
         weights /= weights.sum(axis=1, keepdims=True)
         return indices, weights.astype(np.float32)
 
+
 class Selector(nn.Module):
+    """Scores every row of a merged cloud; select() keeps the budget(N) highest scores."""
+
     def __init__(self, cfg=None):
         super().__init__()
         self.cfg = cfg or Geometry()
         self.branches = nn.ModuleList(nn.Sequential(nn.Linear(4, 16), nn.ReLU(),
-                                                     nn.Linear(16, 24), nn.ReLU()) for _ in range(2))
+                                                    nn.Linear(16, 24), nn.ReLU()) for _ in range(2))
         self.point_mlp = nn.Sequential(nn.Linear(4, 32), nn.ReLU(), nn.Linear(32, 32), nn.ReLU())
         self.head = nn.Sequential(nn.Linear(80, 48), nn.ReLU(), nn.Linear(48, 1))
         self.register_buffer("normalizer", torch.tensor([50., 50., 5., 255.]))

@@ -1,0 +1,1306 @@
+{
+  "tokens": [
+    "1e3d79dae62742a0ad64c91679863358",
+    "4246e57f018745c9b2bc68feb3d71b58",
+    "576f17c305324ed7bf460f0110617355",
+    "ba2491f55619445e9d2e472f39f3b01b",
+    "348c8122f47349429a6cd694dcac86e6",
+    "a5addc41b07842768a2183abdd01cff8",
+    "384e26fb47f94faea344766bb26f987a",
+    "29796060110c4163b07f06eff4af0753",
+    "9c7c7d5d109c40fcaecd3c422d37b4f6",
+    "98fa81992fb04e799c329eca220e7164",
+    "2690c36281244c06b709e9f4eeb1317a",
+    "f2a6d0e38153467ba0d02706024e258d"
+  ],
+  "methods": [
+    "full",
+    "T+V 0.5m__s42",
+    "T+V 0.5m__s43",
+    "T+V 0.5m__s44",
+    "T+V 0.25m__s42",
+    "T+V 0.25m__s43",
+    "T+V 0.25m__s44",
+    "T+V 0.15m__s42",
+    "T+V 0.15m__s43",
+    "T+V 0.15m__s44",
+    "T+V detector grid__s42",
+    "T+V detector grid__s43",
+    "T+V detector grid__s44",
+    "detector-voxel coverage__s42",
+    "detector-voxel coverage__s43",
+    "detector-voxel coverage__s44"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "retention": 0.25,
+  "budget_rule": "round(N * 0.25), Python half-to-even",
+  "scenes": [
+    "scene-0061",
+    "scene-0655",
+    "scene-0757",
+    "scene-1077",
+    "scene-1094",
+    "scene-1100"
+  ],
+  "oracle_margin_m": 1.0,
+  "configs": [
+    {
+      "name": "T+V 0.5m",
+      "keyframe_first": true,
+      "time_decay": 0.0,
+      "voxel_m": 0.5,
+      "distance_bands": false,
+      "voxel_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recent_sweeps": false,
+      "coverage_first": false,
+      "keyframe_reps": false,
+      "detector_range": null,
+      "oracle": false
+    },
+    {
+      "name": "T+V 0.25m",
+      "keyframe_first": true,
+      "time_decay": 0.0,
+      "voxel_m": 0.25,
+      "distance_bands": false,
+      "voxel_origin": [
+        -54.0,
+        -54.0,
+        -5.0
+      ],
+      "recent_sweeps": false,
+      "coverage_first": false,
+      "keyframe_reps": false,
+      "detector_range": null,
+      "oracle": false
+    },
+    {
+      "name": "T+V 0.15m",
+      "keyframe_first": true,
+      "time_decay": 0.0,
+      "voxel_m": 0.15,
+      "distance_bands": false,
+      "voxel_origin": [
+        -54.0,
+        -54.0,
+        -5.0
+      ],
+      "recent_sweeps": false,
+      "coverage_first": false,
+      "keyframe_reps": false,
+      "detector_range": null,
+      "oracle": false
+    },
+    {
+      "name": "T+V detector grid",
+      "keyframe_first": true,
+      "time_decay": 0.0,
+      "voxel_m": [
+        0.075,
+        0.075,
+        0.2
+      ],
+      "distance_bands": false,
+      "voxel_origin": [
+        -54.0,
+        -54.0,
+        -5.0
+      ],
+      "recent_sweeps": false,
+      "coverage_first": false,
+      "keyframe_reps": false,
+      "detector_range": null,
+      "oracle": false
+    },
+    {
+      "name": "detector-voxel coverage",
+      "keyframe_first": true,
+      "time_decay": 0.0,
+      "voxel_m": [
+        0.075,
+        0.075,
+        0.2
+      ],
+      "distance_bands": false,
+      "voxel_origin": [
+        -54.0,
+        -54.0,
+        -5.0
+      ],
+      "recent_sweeps": false,
+      "coverage_first": true,
+      "keyframe_reps": true,
+      "detector_range": [
+        -54.0,
+        -54.0,
+        -5.0,
+        54.0,
+        54.0,
+        3.0
+      ],
+      "oracle": false
+    }
+  ],
+  "frames": {
+    "1e3d79dae62742a0ad64c91679863358": {
+      "scene": "scene-0061",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n015-2018-07-24-11-22-45+0800__LIDAR_TOP__1532402934146351.pcd.bin",
+      "timestamp": 1532402934146351,
+      "points": 267610,
+      "keyframe_points": 34752,
+      "global_from_lidar": [
+        [
+          -0.98529432874135,
+          -0.168368658128452,
+          0.02910465100558586,
+          396.79518091624595
+        ],
+        [
+          0.16676670119949624,
+          -0.9846901350804903,
+          -0.050736626279279745,
+          1134.6753531837821
+        ],
+        [
+          0.037201520414767965,
+          -0.04513682349467952,
+          0.9982878913638289,
+          1.818442525475383
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          0.002033271791688551,
+          0.9997040585673611,
+          0.024241722087493377,
+          0.943713
+        ],
+        [
+          -0.999980529778975,
+          0.0021756571533340097,
+          -0.005848639064917931,
+          0.0
+        ],
+        [
+          -0.0058996498863628614,
+          -0.024229358222975842,
+          0.9996890178106995,
+          1.84023
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.1347550670000146,
+        "T+V 0.5m__s43": 0.13302403799997364,
+        "T+V 0.5m__s44": 0.1324214509999706,
+        "T+V 0.25m__s42": 0.13449545299999954,
+        "T+V 0.25m__s43": 0.13551225399999112,
+        "T+V 0.25m__s44": 0.1383660629999781,
+        "T+V 0.15m__s42": 0.13682545099999288,
+        "T+V 0.15m__s43": 0.13662156000003733,
+        "T+V 0.15m__s44": 0.13742851300003167,
+        "T+V detector grid__s42": 0.1401298680000309,
+        "T+V detector grid__s43": 0.13964976099998694,
+        "T+V detector grid__s44": 0.14084549899996546,
+        "detector-voxel coverage__s42": 0.15623405899998488,
+        "detector-voxel coverage__s43": 0.15760048099997448,
+        "detector-voxel coverage__s44": 0.1566289250000068
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "e9a0abbd6e7cdccabe8445458560b4a24f424615a904cf0bb0a578856c75d7ea",
+        "T+V 0.5m__s42": "e60c070dfc9ae10d28587f39eca0c1a0eda1bccde327ee6021f0c1ddf662f6e9",
+        "T+V 0.5m__s43": "6f852686c77b5e57eb6e54708edbc37900494a9ef91dc3aa8834944ddd9fbb1a",
+        "T+V 0.5m__s44": "024690e1fa9d0b25219c26c06bcff3bdb65d77d1b551c847a3a97aca93681f28",
+        "T+V 0.25m__s42": "c94df5b50b8786a0a24a7b99c54e05882540e45b50818dab8c07183f0e5ea8e3",
+        "T+V 0.25m__s43": "051ffe426770c6e6e5813eec679ac7359e3edcd0e615af09257d3a73686afbc0",
+        "T+V 0.25m__s44": "b16639336e275587f585496ffbdea58603a414bcd35ce19662fdfd1d1499555a",
+        "T+V 0.15m__s42": "0f4bc6c87905666af338b1ac5de2e8d3c7b9dc3b87e6cf5c64418edf09b7c4b5",
+        "T+V 0.15m__s43": "c1b8668c0cb184f7eb4a71e94c9590f92ef6db24974ffb1837764413da473e90",
+        "T+V 0.15m__s44": "c402caace51c93d8c743db411a8d68b3c6276bc95558c4a2859513d34ca16eb3",
+        "T+V detector grid__s42": "99ea1202510646302b7363b75fda922ef7c162b8fca48f4f71e63bbf9521ecb6",
+        "T+V detector grid__s43": "7d8b7d213dd08a287c12162c6fe00bc78e276116e646254c7a9248c119d9f62a",
+        "T+V detector grid__s44": "39705868eee20bf0888c37efec9b8a8e04c6c9e8653386f2e27803903fc3e2c1",
+        "detector-voxel coverage__s42": "1835b794cda6cbeb07503e47695ecc53a2e184b1a31758d383e8cd9509ed8499",
+        "detector-voxel coverage__s43": "3568a6534687ad74b292f4d05ce96d01cee72917fc142b872687b99379d2e795",
+        "detector-voxel coverage__s44": "c0a57a490c96325d1df1b75f284ce4591780a09dc1147f31ef72436940e7757e"
+      }
+    },
+    "4246e57f018745c9b2bc68feb3d71b58": {
+      "scene": "scene-0061",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n015-2018-07-24-11-22-45+0800__LIDAR_TOP__1532402940797343.pcd.bin",
+      "timestamp": 1532402940797343,
+      "points": 268876,
+      "keyframe_points": 34720,
+      "global_from_lidar": [
+        [
+          -0.5097586815141589,
+          0.8588516737749015,
+          0.05019849674040562,
+          408.1052928402183
+        ],
+        [
+          -0.8584359131778262,
+          -0.511634102868334,
+          0.03630878335426247,
+          1110.1104746116403
+        ],
+        [
+          0.05686712220165501,
+          -0.02458347485945215,
+          0.9980790465571034,
+          1.8363520735467274
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          0.002033271791688551,
+          0.9997040585673611,
+          0.024241722087493377,
+          0.943713
+        ],
+        [
+          -0.999980529778975,
+          0.0021756571533340097,
+          -0.005848639064917931,
+          0.0
+        ],
+        [
+          -0.0058996498863628614,
+          -0.024229358222975842,
+          0.9996890178106995,
+          1.84023
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.16180575499998895,
+        "T+V 0.5m__s43": 0.1340391300000192,
+        "T+V 0.5m__s44": 0.13327277700000195,
+        "T+V 0.25m__s42": 0.1361763620000147,
+        "T+V 0.25m__s43": 0.1347865149999734,
+        "T+V 0.25m__s44": 0.13530051300000423,
+        "T+V 0.15m__s42": 0.13726059800001167,
+        "T+V 0.15m__s43": 0.1362495680000393,
+        "T+V 0.15m__s44": 0.13951449600000387,
+        "T+V detector grid__s42": 0.14301197399998955,
+        "T+V detector grid__s43": 0.14248607399997582,
+        "T+V detector grid__s44": 0.14295208400000092,
+        "detector-voxel coverage__s42": 0.16121184799999355,
+        "detector-voxel coverage__s43": 0.1570618330000002,
+        "detector-voxel coverage__s44": 0.15633392299997695
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "7533d1b1fe715d1bf33a3f4bbdbe6d24b3b9f33cebdffeb40a64e5755e7ab882",
+        "T+V 0.5m__s42": "43f1dc02879aaf4b7585013ccfca23986547acf1af04f63566a78ce52180bcb7",
+        "T+V 0.5m__s43": "3f15264505b470974e23eff2bebd457ffeec557596e8731c05183b8e5384cd19",
+        "T+V 0.5m__s44": "1e90f12135c64bf48f1c17d48e39d0ffd6d497a369cb6613ea23ef0c899ac55d",
+        "T+V 0.25m__s42": "06ce5846df693f4ee9ae486ed9f5dde6533054513192e0fd804337381d2124aa",
+        "T+V 0.25m__s43": "71da62dd99763999df2a238d7b0a350b2c670bfb00016be482e6e979ca812f75",
+        "T+V 0.25m__s44": "0fd875442837e2d54806c71a7857ef3a065f259654be6021afa55368a6bd1814",
+        "T+V 0.15m__s42": "f78efc8cdcb55f277488b31e1da5f8bfea6100483e67ebdeb3c33657650a7d92",
+        "T+V 0.15m__s43": "656eaa7a01ecfccbb24491ede0838938dfa32e1783ccd5d2288a7d32c1e26dc0",
+        "T+V 0.15m__s44": "2d02c97f2a93bfaa96848a1061d1aa73b56212407ae6a32ac95c9906a149ecd2",
+        "T+V detector grid__s42": "e32df00b5e3cac3582ec9cf8195bce55298a3064289266cc86b23323b926412b",
+        "T+V detector grid__s43": "ebd66a8f95865fc3076da17eb27114530724a853fbf4e3967ce8a66df0779826",
+        "T+V detector grid__s44": "220c3602a586b514abf322de59e0113f2bdccb87ddac9c989a845c2e22b7b21b",
+        "detector-voxel coverage__s42": "1775893a0e7a62768a7e9efc69f973a568ba2926cd35e532d3054173741fac6c",
+        "detector-voxel coverage__s43": "d243e8d9cbe77c76373b84fe96fae566d90889eadf0a521e8834b844b6162d7c",
+        "detector-voxel coverage__s44": "fc4ed708487fcca72c2ed425b7f541f0284c9768858450f4f9f767f0bb0f03e5"
+      }
+    },
+    "576f17c305324ed7bf460f0110617355": {
+      "scene": "scene-0655",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n008-2018-08-27-11-48-51-0400__LIDAR_TOP__1535385098900804.pcd.bin",
+      "timestamp": 1535385098900804,
+      "points": 273057,
+      "keyframe_points": 34720,
+      "global_from_lidar": [
+        [
+          0.024106792253858964,
+          0.9982874846830851,
+          0.05330066127496522,
+          1830.2319095461241
+        ],
+        [
+          -0.9996565485911939,
+          0.02352306330896544,
+          0.011552071299322657,
+          867.8449429622353
+        ],
+        [
+          0.010278493370699743,
+          -0.05356083847067457,
+          0.9985116870404407,
+          1.8327352401967691
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          -0.0005427950039370577,
+          0.998930699141145,
+          0.04622946773398128,
+          0.985793
+        ],
+        [
+          -0.9999954923496243,
+          -0.00040569316662747434,
+          -0.002975011510460049,
+          0.0
+        ],
+        [
+          -0.0029530753489403067,
+          -0.04623087416908821,
+          0.9989264165190275,
+          1.84019
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.16234414299998434,
+        "T+V 0.5m__s43": 0.13464767599998595,
+        "T+V 0.5m__s44": 0.13631365200001255,
+        "T+V 0.25m__s42": 0.1383202079999819,
+        "T+V 0.25m__s43": 0.13646741700000575,
+        "T+V 0.25m__s44": 0.1379186089999962,
+        "T+V 0.15m__s42": 0.14015792899999724,
+        "T+V 0.15m__s43": 0.1402750060000244,
+        "T+V 0.15m__s44": 0.14054200499998615,
+        "T+V detector grid__s42": 0.14240149599999086,
+        "T+V detector grid__s43": 0.14243930599997157,
+        "T+V detector grid__s44": 0.14315083499997172,
+        "detector-voxel coverage__s42": 0.1575415449999582,
+        "detector-voxel coverage__s43": 0.1574225989999718,
+        "detector-voxel coverage__s44": 0.15728582899998855
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "1ffc19ad6e23f657adea52207820773d3e375b765ceb87f674b9c05a5fcf5d27",
+        "T+V 0.5m__s42": "00ee90290604877790a1f014b33f469e6ccd4335e44220be29a4224fdf9118ee",
+        "T+V 0.5m__s43": "d63daf25faca09aa193e0c216b5fbcc0c4a4eb0990bc53c037f3ac143314a915",
+        "T+V 0.5m__s44": "277794a30a7fa7a857648ec50dbc1e628adcc67e3489331f0093418248b899aa",
+        "T+V 0.25m__s42": "281c42a17fd8a46275d7e582dfa7e5315cf42bdc64be8134428df888e3e7f088",
+        "T+V 0.25m__s43": "717ec0aed0f6e9c06e32a1fe57687a3835c0ece19668278d503545041faba7cd",
+        "T+V 0.25m__s44": "15debd664b21f3872ac710900d5eb3870453b643a30afd6411c62e0c0d0e67c3",
+        "T+V 0.15m__s42": "f71326d5b2b80012d4e4e8b4127783ff179c96cfbdec15defcccb93159787644",
+        "T+V 0.15m__s43": "bf581c361205b403ae5b443d11dda98d59d050eb2ce9265c43df209e8d065c1d",
+        "T+V 0.15m__s44": "a3541add3f1e7dc47d648225a82bddd1a2d107a553d4d396a5442e10e4abbeee",
+        "T+V detector grid__s42": "d43d83f680551b407083bfd522cb5f10e61257fa809c4a0be30e8de28ac5d903",
+        "T+V detector grid__s43": "daf7636a564d2715d845493b80545f7b29b2b8388150b5a86640af5cabc73ab4",
+        "T+V detector grid__s44": "1c43ef692b881e6fcebaed802380594e0f68476f72f36da5a2486160ae80e647",
+        "detector-voxel coverage__s42": "06962bba4c1831e8ae976a3113c9bbdc0682b5aaa0cbd5f74a34374001487958",
+        "detector-voxel coverage__s43": "0eaa47d016d79cae4603f75720a9138165f30e8aa27aa840ebae4a2a7bf98ff5",
+        "detector-voxel coverage__s44": "43b76876e630c5ecbab367d3ec5e7d29da25ce8911b2b9fa0ce3aa558b9a22b2"
+      }
+    },
+    "ba2491f55619445e9d2e472f39f3b01b": {
+      "scene": "scene-0655",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n008-2018-08-27-11-48-51-0400__LIDAR_TOP__1535385105450180.pcd.bin",
+      "timestamp": 1535385105450180,
+      "points": 257180,
+      "keyframe_points": 34752,
+      "global_from_lidar": [
+        [
+          0.0268007913935806,
+          0.9987546260247362,
+          0.04208223585870321,
+          1879.9536014660484
+        ],
+        [
+          -0.9988614898007142,
+          0.025094212404346228,
+          0.0405709834352544,
+          869.1169851834926
+        ],
+        [
+          0.039464436823245186,
+          -0.04312165926764998,
+          0.998290078448258,
+          1.8415353243176762
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          -0.0005427950039370577,
+          0.998930699141145,
+          0.04622946773398128,
+          0.985793
+        ],
+        [
+          -0.9999954923496243,
+          -0.00040569316662747434,
+          -0.002975011510460049,
+          0.0
+        ],
+        [
+          -0.0029530753489403067,
+          -0.04623087416908821,
+          0.9989264165190275,
+          1.84019
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.15156072299998868,
+        "T+V 0.5m__s43": 0.12484571400000277,
+        "T+V 0.5m__s44": 0.12459059100001468,
+        "T+V 0.25m__s42": 0.12746587399999498,
+        "T+V 0.25m__s43": 0.12735520800003997,
+        "T+V 0.25m__s44": 0.12715253100003565,
+        "T+V 0.15m__s42": 0.12857795700000452,
+        "T+V 0.15m__s43": 0.12976683900001262,
+        "T+V 0.15m__s44": 0.12913935900002116,
+        "T+V detector grid__s42": 0.13124465800001417,
+        "T+V detector grid__s43": 0.13157266000001755,
+        "T+V detector grid__s44": 0.13187023199998293,
+        "detector-voxel coverage__s42": 0.1480427160000204,
+        "detector-voxel coverage__s43": 0.14738664899999776,
+        "detector-voxel coverage__s44": 0.14773504100003265
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "e6143303bcc63e28a79d2a0dc87db02b58d4fd71411e0f4153bfc1134e4d1d0c",
+        "T+V 0.5m__s42": "69c748d0905d437934a4b91a2725ca37faf88b415404f46b67fd1306e4efaa8b",
+        "T+V 0.5m__s43": "fbcf91ec3ec9312ff78c2df796a1474b6fb60dc1d33a36e24ee933f77ed32eb2",
+        "T+V 0.5m__s44": "88abf8d13c45086487a9d99949c80faaa785e657bd80e3e443de61360787fa2f",
+        "T+V 0.25m__s42": "6501478d976a740e8431c6ec71df76eebf5ffb348845cec13f516d371319d201",
+        "T+V 0.25m__s43": "376dc90461187bf2e9f6f934d91bd2f514f8dd4e862b1fc39329f36972b43444",
+        "T+V 0.25m__s44": "843e2024952b47ba218c37747f5289555a6b82639d60be6e686ae06847f316dc",
+        "T+V 0.15m__s42": "e009c97f7eb799975c069bae724488127a7dd4a18bea9b87fbe87cf8941e7e22",
+        "T+V 0.15m__s43": "65049e43179de7bdba42a7e2ae4862271cbd0f49eee013d76cae696df84b3f61",
+        "T+V 0.15m__s44": "5d7edeb6c46a2110712371bcc337fec8ab788a29a7f89820bbb0b05973e7b0ba",
+        "T+V detector grid__s42": "6478f677a10095d5f03be8f61a1d585528c9a4f89090543cf6d5b728f2b732c4",
+        "T+V detector grid__s43": "d419183d35dc6412ee673127718ad0b6914a89a02ef277b9b9d4d830425d0126",
+        "T+V detector grid__s44": "bdf028139d5e576baa6953c0627518a0f3bc5dbfcc549d875692b9a915b470bc",
+        "detector-voxel coverage__s42": "4ad23f4841b526f5443dfc37805e3562307199ac6974d5da8cb49e12a08f50f0",
+        "detector-voxel coverage__s43": "5bf1aad75138a67b490cfa9a797aab8180ad4d4be03b29f775525bb5718e5c0f",
+        "detector-voxel coverage__s44": "07550341e1c0435e5daa9c5e8a47e66cbe4014e7f465d447b9ac6181753af93b"
+      }
+    },
+    "348c8122f47349429a6cd694dcac86e6": {
+      "scene": "scene-0757",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n008-2018-08-30-15-16-55-0400__LIDAR_TOP__1535657115148131.pcd.bin",
+      "timestamp": 1535657115148131,
+      "points": 271959,
+      "keyframe_points": 34752,
+      "global_from_lidar": [
+        [
+          0.41544397817649686,
+          -0.9080132266434241,
+          -0.05402111843977856,
+          309.8458820579628
+        ],
+        [
+          0.9089271782026599,
+          0.4120799581980711,
+          0.06357273610618303,
+          668.3649986925003
+        ],
+        [
+          -0.03546386500984915,
+          -0.07551217313833689,
+          0.9965140370243107,
+          1.8094962888447943
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          -0.0005427950039370577,
+          0.998930699141145,
+          0.04622946773398128,
+          0.985793
+        ],
+        [
+          -0.9999954923496243,
+          -0.00040569316662747434,
+          -0.002975011510460049,
+          0.0
+        ],
+        [
+          -0.0029530753489403067,
+          -0.04623087416908821,
+          0.9989264165190275,
+          1.84019
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.16081793000000744,
+        "T+V 0.5m__s43": 0.13385256199995865,
+        "T+V 0.5m__s44": 0.13535208100000773,
+        "T+V 0.25m__s42": 0.13683065800000804,
+        "T+V 0.25m__s43": 0.13718822399999908,
+        "T+V 0.25m__s44": 0.1375772910000137,
+        "T+V 0.15m__s42": 0.13830410400004212,
+        "T+V 0.15m__s43": 0.13716332100000272,
+        "T+V 0.15m__s44": 0.1379224830000112,
+        "T+V detector grid__s42": 0.1418122599999947,
+        "T+V detector grid__s43": 0.14144994599996608,
+        "T+V detector grid__s44": 0.14195499600003814,
+        "detector-voxel coverage__s42": 0.1569453990000511,
+        "detector-voxel coverage__s43": 0.1565653949999728,
+        "detector-voxel coverage__s44": 0.15700281499999846
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "0d1b077c6d745e3a99ae2507b19949af24797b9ba6af57765da59401a615e048",
+        "T+V 0.5m__s42": "81cd9661c26b4d0a2f25377d09f9457139fb7a087bd68492748523184c0bdaee",
+        "T+V 0.5m__s43": "80f5e28922ec03f61147b257cc7cee74583debf1658ecb6fe2cbd96889744c00",
+        "T+V 0.5m__s44": "1c28fcda75f280a6232b6e3152af7bd0179743d04c400634883609db839ed83d",
+        "T+V 0.25m__s42": "4afdbfb0d053e88aab49ed3c85230dac230af0d1c79c940a0dbd7010b41f9fb2",
+        "T+V 0.25m__s43": "46a49031d57422ede882339426002d721513fe1e9460c85173df3d504e157c45",
+        "T+V 0.25m__s44": "fcc3287846fd514f2e6ffcb446616b3cf0ff68e244c6e15ed53b0a35f3c35e0e",
+        "T+V 0.15m__s42": "3799c36fb4679bfd85a39a4b67d261e7ab12c8a440f2ab3c231d15fb9e00148c",
+        "T+V 0.15m__s43": "bedb3ee260db82beb0a679bfd51ee2b4ca85df633fd5c1498f2cb7f61efd65d0",
+        "T+V 0.15m__s44": "1bd583ea0c0af783e7273d8f00ff46a2e2bf8bb43d604e8a02351038275ce23f",
+        "T+V detector grid__s42": "9e421727dd32b5742ba503364cd9eaeaa1ecaed0e6dc1932fd6781139678e04a",
+        "T+V detector grid__s43": "618ca6ffdf5030fd270eaae66b6a5634e656358df78dbd4740f1c3814c849656",
+        "T+V detector grid__s44": "94ed0d09faecd2164cb276fc6e2a36501b32d4eb8f0c589ac3bb6fdf2fa03f91",
+        "detector-voxel coverage__s42": "5d81cdc58e11348ed152d7a544ae9af8323300ca274bf6c25711f743d5bb57a9",
+        "detector-voxel coverage__s43": "4b49918c2cf0508ada68c0ed5b4da0b736245c29b9fe1a9654f24c3f41ec9ae4",
+        "detector-voxel coverage__s44": "0e5ab67735ee1c0b606a03cde4c715c799e84279d002689e18fba586f3ed72a6"
+      }
+    },
+    "a5addc41b07842768a2183abdd01cff8": {
+      "scene": "scene-0757",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n008-2018-08-30-15-16-55-0400__LIDAR_TOP__1535657121649287.pcd.bin",
+      "timestamp": 1535657121649287,
+      "points": 269840,
+      "keyframe_points": 34688,
+      "global_from_lidar": [
+        [
+          0.44830104694894135,
+          -0.8924659287585044,
+          -0.050306434078592185,
+          308.28674259400486
+        ],
+        [
+          0.8927860523247688,
+          0.4442546468649632,
+          0.07463828450093558,
+          669.2013904986305
+        ],
+        [
+          -0.04426325879144843,
+          -0.07837330377180489,
+          0.9959409566721584,
+          1.805895193781782
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          -0.0005427950039370577,
+          0.998930699141145,
+          0.04622946773398128,
+          0.985793
+        ],
+        [
+          -0.9999954923496243,
+          -0.00040569316662747434,
+          -0.002975011510460049,
+          0.0
+        ],
+        [
+          -0.0029530753489403067,
+          -0.04623087416908821,
+          0.9989264165190275,
+          1.84019
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.15697686400000066,
+        "T+V 0.5m__s43": 0.12937908999998626,
+        "T+V 0.5m__s44": 0.1338875310000276,
+        "T+V 0.25m__s42": 0.13330894900002477,
+        "T+V 0.25m__s43": 0.1319177070000137,
+        "T+V 0.25m__s44": 0.13211684399999513,
+        "T+V 0.15m__s42": 0.13821181200000865,
+        "T+V 0.15m__s43": 0.13614142199998014,
+        "T+V 0.15m__s44": 0.1369339009999635,
+        "T+V detector grid__s42": 0.13891421199997467,
+        "T+V detector grid__s43": 0.1378871199999594,
+        "T+V detector grid__s44": 0.1477712679999854,
+        "detector-voxel coverage__s42": 0.1528669749999949,
+        "detector-voxel coverage__s43": 0.15177944300000945,
+        "detector-voxel coverage__s44": 0.15251126999999087
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "8f10b468076584121bbf357bd155d577aeed82326ce6ea5a1ffc874f1ee6493a",
+        "T+V 0.5m__s42": "0e375ee86dd2923c186a961e4cc55662a95b4770cf877475cee5151e9a7b7740",
+        "T+V 0.5m__s43": "143a2191c16e38f2b273dcf816606647eea22a975f1d28d0aad308db4fc3585f",
+        "T+V 0.5m__s44": "cdbe7c0f85ad7a259aea81a83b37092ff2f4ddada8f5aa2916b5386d0c5d4c3d",
+        "T+V 0.25m__s42": "676307057c53d6f3accf386f91b0168274ef122741f0f67ee32a3402ac5bc77e",
+        "T+V 0.25m__s43": "02e1c89c90bc754126617884ebe2dcfef3e58033eb8156391368a084f4f9cd1f",
+        "T+V 0.25m__s44": "cd21d310f5efb36a0f66a6ef823059007554be2606d4b225f79bdfbbc2ffe533",
+        "T+V 0.15m__s42": "933ed1ddaac264e651acce31c6762f67c2c97d14828fc2e3d455e9853866bf3b",
+        "T+V 0.15m__s43": "9636106b63fcc61fc0451f1a88fb3c4096ab29e291c90e6253597847f954cca1",
+        "T+V 0.15m__s44": "6c067459f465c69b1aeb289cbe6d033451c2a5da3f3ca6de74af638aec274826",
+        "T+V detector grid__s42": "598e0f19473d5ea98bf0f55268ae8786930ef4bb5301569a3b00a33a470b171d",
+        "T+V detector grid__s43": "1368e59ed2bf328b534b4f5838737192a536d9c1cd54051ffccd087f8bbf9bd8",
+        "T+V detector grid__s44": "e177cd8cf0117d5252c9280fb9ba5a442be0371d8a61dd38473928292426a376",
+        "detector-voxel coverage__s42": "af68a619ec9b3e787f6514194316c3bbe7afc0598c592d715d56a14cbbb097d2",
+        "detector-voxel coverage__s43": "8cdf14d3a604c9ec5099dfb2a28485e9ce92c07d6e90feac2d314eddd5c9344f",
+        "detector-voxel coverage__s44": "c553497d5ea1f19060082afd1253a2e881d54ae7cd108f4e239919aad7aed80d"
+      }
+    },
+    "384e26fb47f94faea344766bb26f987a": {
+      "scene": "scene-1077",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n015-2018-11-21-19-38-26+0800__LIDAR_TOP__1542800374947539.pcd.bin",
+      "timestamp": 1542800374947539,
+      "points": 268914,
+      "keyframe_points": 34720,
+      "global_from_lidar": [
+        [
+          -0.6734740352481426,
+          0.7369173331183982,
+          0.05818563393356846,
+          655.6046022130247
+        ],
+        [
+          -0.7379253445663934,
+          -0.674857012009062,
+          0.005848007247844888,
+          1960.716442541552
+        ],
+        [
+          0.0435764809634,
+          -0.03899817292987604,
+          0.9982886520515889,
+          1.8239046658703744
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          0.002033271791688551,
+          0.9997040585673611,
+          0.024241722087493377,
+          0.943713
+        ],
+        [
+          -0.999980529778975,
+          0.0021756571533340097,
+          -0.005848639064917931,
+          0.0
+        ],
+        [
+          -0.0058996498863628614,
+          -0.024229358222975842,
+          0.9996890178106995,
+          1.84023
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.13383327200000394,
+        "T+V 0.5m__s43": 0.13267617399998244,
+        "T+V 0.5m__s44": 0.1334293439999783,
+        "T+V 0.25m__s42": 0.1376036700000327,
+        "T+V 0.25m__s43": 0.1371512389999907,
+        "T+V 0.25m__s44": 0.13779533700000002,
+        "T+V 0.15m__s42": 0.13800273300000754,
+        "T+V 0.15m__s43": 0.1368936210000129,
+        "T+V 0.15m__s44": 0.1375231199999689,
+        "T+V detector grid__s42": 0.1419151420000162,
+        "T+V detector grid__s43": 0.14094165000000203,
+        "T+V detector grid__s44": 0.14181724100001247,
+        "detector-voxel coverage__s42": 0.1569239410000023,
+        "detector-voxel coverage__s43": 0.15479751999998825,
+        "detector-voxel coverage__s44": 0.155815409000013
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "c0786662cf3e89453e518f94fee468ab980bad6bcf6b975f5d850f8764c865b0",
+        "T+V 0.5m__s42": "c4a950dd5a17ef4b6531a6e7e5a68c087aa1c0b1e530d7e4bea78be67738bb49",
+        "T+V 0.5m__s43": "78a2b065adb1111905e16122470105129da417b60878f36fd52e6f499d40dcff",
+        "T+V 0.5m__s44": "3d6f4b5a561c576cd53abaa1cf516d698c3306e6760af4246a8d4a88c28b3549",
+        "T+V 0.25m__s42": "fa03d8d344c5b62ee71eba0c5d1c1be271a967cc0b2a2e09aab2886206384f1d",
+        "T+V 0.25m__s43": "aed16c1b22e5667a1f62b7be022d629aa06e7659713faeeba9f9c24007aa8bb3",
+        "T+V 0.25m__s44": "e7c2287b91673da047ec49894e8e47b2f18dff3609a7b160837dc090f2b0bdd4",
+        "T+V 0.15m__s42": "927ab9b79a87fce93d299702ac29007a56155ebaae5b3817a8d146c45e010788",
+        "T+V 0.15m__s43": "b4c4e26da14007e455d5035c5eac90986cee16a23339e9a83ecf70b2b1fae503",
+        "T+V 0.15m__s44": "b3d778b91f90651977cb3708db738b5cfe4b1aa6e05d92c37d912de6b13d8a8c",
+        "T+V detector grid__s42": "e249fc04055e58ef5b2c21f7cc6dfe0aa0479b1f3110ddff12f104b3fa42195e",
+        "T+V detector grid__s43": "131df20cb3de3ec793b5be01bf4cfe22bc8815448f3d9a51071df978a8b8a53d",
+        "T+V detector grid__s44": "ce2035cc2642a36fdbde620ceb00d80ee728b5316fce3e5f74bf5f2a7045cb77",
+        "detector-voxel coverage__s42": "dece50332b46d845f8dc21a39e8e6d71fde2bb72061f199c9d5ae3b5eba8d020",
+        "detector-voxel coverage__s43": "29590829b22af822d517e5e6cfadb415c2474144b901c73026969fd255ece396",
+        "detector-voxel coverage__s44": "ba1d0830025d16a9dc6ab76033365da9a16a470f959c37994beb2f89a4283b66"
+      }
+    },
+    "29796060110c4163b07f06eff4af0753": {
+      "scene": "scene-1077",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n015-2018-11-21-19-38-26+0800__LIDAR_TOP__1542800381448102.pcd.bin",
+      "timestamp": 1542800381448102,
+      "points": 275479,
+      "keyframe_points": 34720,
+      "global_from_lidar": [
+        [
+          -0.6483477475535423,
+          0.760273862144746,
+          0.04035904832574725,
+          719.6729660953077
+        ],
+        [
+          -0.7605450411751732,
+          -0.6491848612291425,
+          0.011412987985340203,
+          1901.6571751392314
+        ],
+        [
+          0.034877479640916656,
+          -0.023295289017545278,
+          0.9991200583130572,
+          1.8396454161319902
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          0.002033271791688551,
+          0.9997040585673611,
+          0.024241722087493377,
+          0.943713
+        ],
+        [
+          -0.999980529778975,
+          0.0021756571533340097,
+          -0.005848639064917931,
+          0.0
+        ],
+        [
+          -0.0058996498863628614,
+          -0.024229358222975842,
+          0.9996890178106995,
+          1.84023
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.13708177600000226,
+        "T+V 0.5m__s43": 0.13749293399996532,
+        "T+V 0.5m__s44": 0.13793638999999303,
+        "T+V 0.25m__s42": 0.13930447700005288,
+        "T+V 0.25m__s43": 0.1405104929999652,
+        "T+V 0.25m__s44": 0.14263137699998651,
+        "T+V 0.15m__s42": 0.14159738000000743,
+        "T+V 0.15m__s43": 0.14132091599998375,
+        "T+V 0.15m__s44": 0.14186620799995353,
+        "T+V detector grid__s42": 0.14366647700001067,
+        "T+V detector grid__s43": 0.14426171700000623,
+        "T+V detector grid__s44": 0.14600754099996038,
+        "detector-voxel coverage__s42": 0.16126825499998176,
+        "detector-voxel coverage__s43": 0.16056023400000186,
+        "detector-voxel coverage__s44": 0.15974749599996585
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "0f0367af04494a44a948b0335c117256434d89099c52fbcdfda3157e0683299e",
+        "T+V 0.5m__s42": "1bd8b62c36618caaf537bbcce02644e451efdd0d03f181bbc374921792f21a13",
+        "T+V 0.5m__s43": "6510f0bc9d436b8c2445ba4e45c14a51bc7a34f1d7d7b289b006e8f1a94a8ab1",
+        "T+V 0.5m__s44": "7b18f907545d9c695135d91aca5f08a5571f887963a33c65bc298cff9748e953",
+        "T+V 0.25m__s42": "0899355a57aa3a5a5f28439b8cc3ce74d1cf65921af7d1f2c7eb34ba1a880e21",
+        "T+V 0.25m__s43": "7e2a02d6176f8362c2e0d1818d6d60ce52470d993271b08ca9d8d8c22c191955",
+        "T+V 0.25m__s44": "80f3fdcd37ddb9c4c148d6f46df26c95508dfd35f686376e57c42f2174125b7a",
+        "T+V 0.15m__s42": "50d1a437dac827deb42805ecb8cab4bf2d77ff48aafe8ccecbf689ebe4a99865",
+        "T+V 0.15m__s43": "303c400e7a6fb5a5d0532060d4ba4e1aa62fcd18e853b79bb50dd092c43c807b",
+        "T+V 0.15m__s44": "77bc474685ddca835abcc546f3a3d55ec6b8a26dfb9c40e2f3bdb41a6da3c780",
+        "T+V detector grid__s42": "a40b3d491d4e3d38de5f7af116d9f60ae9c21a63c2abc198d94de6755eb25496",
+        "T+V detector grid__s43": "38df440690a831e0993356ee307e74f39e9bec82c9c0fc30d815bf14dc0c74dd",
+        "T+V detector grid__s44": "747c1402b48617889f74120c0a7c4d771f29c20b8600f9ffce822862cd0b3d61",
+        "detector-voxel coverage__s42": "9d72c0813f6770c93a651e96e855564fdd78f269c1020f578c5a228dbf62a0e8",
+        "detector-voxel coverage__s43": "2260549d11993d82e2a5c29adabd25d12ce1246bad32f3d05a5e0d5ffe007444",
+        "detector-voxel coverage__s44": "49df28c9ea06d73b6b4f3790fc95285210f747c325dc68a70f6fdabd1aecce92"
+      }
+    },
+    "9c7c7d5d109c40fcaecd3c422d37b4f6": {
+      "scene": "scene-1094",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n015-2018-11-21-19-38-26+0800__LIDAR_TOP__1542800854948033.pcd.bin",
+      "timestamp": 1542800854948033,
+      "points": 267656,
+      "keyframe_points": 34720,
+      "global_from_lidar": [
+        [
+          -0.5522718963988646,
+          -0.8322937055011371,
+          -0.04778012380884437,
+          1512.482106096184
+        ],
+        [
+          0.8334381866932622,
+          -0.5525487579374226,
+          -0.008405894554342631,
+          1212.9812991014542
+        ],
+        [
+          -0.019404674937987573,
+          -0.044464119073678504,
+          0.9988225071080212,
+          1.8205488635616591
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          0.002033271791688551,
+          0.9997040585673611,
+          0.024241722087493377,
+          0.943713
+        ],
+        [
+          -0.999980529778975,
+          0.0021756571533340097,
+          -0.005848639064917931,
+          0.0
+        ],
+        [
+          -0.0058996498863628614,
+          -0.024229358222975842,
+          0.9996890178106995,
+          1.84023
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.13369943200001444,
+        "T+V 0.5m__s43": 0.1339655890000131,
+        "T+V 0.5m__s44": 0.1351713949999862,
+        "T+V 0.25m__s42": 0.1355317740000146,
+        "T+V 0.25m__s43": 0.1358798520000164,
+        "T+V 0.25m__s44": 0.13770327399998905,
+        "T+V 0.15m__s42": 0.13913198399995963,
+        "T+V 0.15m__s43": 0.13806839699998363,
+        "T+V 0.15m__s44": 0.13733597399999553,
+        "T+V detector grid__s42": 0.14111794199999395,
+        "T+V detector grid__s43": 0.13933571600000505,
+        "T+V detector grid__s44": 0.14018658899999537,
+        "detector-voxel coverage__s42": 0.15489927599998055,
+        "detector-voxel coverage__s43": 0.15578172599998652,
+        "detector-voxel coverage__s44": 0.15602647800000113
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "5528a73c8f348797f54d723b00b13c0347acb1368a8c08537d59156da5525d89",
+        "T+V 0.5m__s42": "48a449189c8744fbb8c3ea3378347b67c3597258dac02fef3798a543affff457",
+        "T+V 0.5m__s43": "ee3d7ca0bf79b776a16f9217c0de235c6a56903ae4bf34e0acc8b714092a8c38",
+        "T+V 0.5m__s44": "b01e41eecf948ab03e373d22646d34de883e9b92de67a8d6a76c36c2a7bd560a",
+        "T+V 0.25m__s42": "db1aab70e1c72b29292f8d4fd2a974e14f16a7870ec17b8968e24e289236aad2",
+        "T+V 0.25m__s43": "498fcc8671899177192b100dfaf5db0df01ac293939ee5aada7b3c3c7cf1358b",
+        "T+V 0.25m__s44": "813fd1ee07a850f79fc3a7da71c5c4bbd65e4f8c7eec48ef205032593158278d",
+        "T+V 0.15m__s42": "44cd5d1a42d39eaec84bbb45a156251714c7cf91671378a60e3512d35b0bf337",
+        "T+V 0.15m__s43": "d977eb17522e3f8ba77553d3c41825d24abe77967d3cb5ca02e7c942720ca12a",
+        "T+V 0.15m__s44": "8d580f8ae0ceed618d460917b36fbfb18a0c0c004a30c7ed6821d6c5b6538abe",
+        "T+V detector grid__s42": "6165a7ccde0bfd669db291a47a9e85b3674109d415ad199ff578bc3d5915e7c1",
+        "T+V detector grid__s43": "a3c0e94af65136eb31e217c6178b2607e20a2254dc7843149461682fa16f97d9",
+        "T+V detector grid__s44": "690785025976ecb60d1f2f3bf9d653380b3fb55d735ea83b530a5ea559d2b866",
+        "detector-voxel coverage__s42": "cb9c0fffb6f81b63fde2c1ff1a10eaa80ab5eec0a05fb74749ab8b3bbfb7349f",
+        "detector-voxel coverage__s43": "7a2ea5a0c7d61b752b884127ef5ea48793f918fefd4cf44aa469efbff964c6f4",
+        "detector-voxel coverage__s44": "4b7795d86d2802beca764516f0d7f2bbe9e6b757a75072b92e38c01055f38013"
+      }
+    },
+    "98fa81992fb04e799c329eca220e7164": {
+      "scene": "scene-1094",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n015-2018-11-21-19-38-26+0800__LIDAR_TOP__1542800861447555.pcd.bin",
+      "timestamp": 1542800861447555,
+      "points": 273656,
+      "keyframe_points": 34752,
+      "global_from_lidar": [
+        [
+          -0.903796197070381,
+          -0.4275856741221972,
+          0.017970126504378257,
+          1491.7928568422492
+        ],
+        [
+          0.4274587923164648,
+          -0.9039728630194312,
+          -0.010585074199172656,
+          1173.0938997218352
+        ],
+        [
+          0.020770532792070903,
+          -0.0018852612335844249,
+          0.9997824917238822,
+          1.8602496283135663
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          0.002033271791688551,
+          0.9997040585673611,
+          0.024241722087493377,
+          0.943713
+        ],
+        [
+          -0.999980529778975,
+          0.0021756571533340097,
+          -0.005848639064917931,
+          0.0
+        ],
+        [
+          -0.0058996498863628614,
+          -0.024229358222975842,
+          0.9996890178106995,
+          1.84023
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.13609819800001333,
+        "T+V 0.5m__s43": 0.13555087699995738,
+        "T+V 0.5m__s44": 0.13624255700000276,
+        "T+V 0.25m__s42": 0.138661060000004,
+        "T+V 0.25m__s43": 0.14130622699997275,
+        "T+V 0.25m__s44": 0.1402844899999991,
+        "T+V 0.15m__s42": 0.14087834899999052,
+        "T+V 0.15m__s43": 0.1399938590000147,
+        "T+V 0.15m__s44": 0.14076373700004297,
+        "T+V detector grid__s42": 0.14414314800001193,
+        "T+V detector grid__s43": 0.1430395819999717,
+        "T+V detector grid__s44": 0.14482684900002596,
+        "detector-voxel coverage__s42": 0.1592069239999887,
+        "detector-voxel coverage__s43": 0.1596244410000054,
+        "detector-voxel coverage__s44": 0.15931705100001636
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "249203dfafc2f9e7f6b521bdf9cda2021a63deaf3f4809fccae11a1888f8f889",
+        "T+V 0.5m__s42": "7d10cf54976461f1380db306e15d115f534c80b66eb99aeb9d14b68c14c38616",
+        "T+V 0.5m__s43": "836f877ee4027581457e1c08ae426f68b0f73e9684404c8b3ed7eede81dc7e64",
+        "T+V 0.5m__s44": "fcc382c5f4008035c712a166c602f62e0efbf6f8f4605ec13f4bd7f1b5ddb00f",
+        "T+V 0.25m__s42": "7f88b3819dce6f149b34fa99fca5119b400a22687b144117313740320d3de836",
+        "T+V 0.25m__s43": "af2bd7832eeb3da3edce639187ea2f52aedba033089f36c765c187f079cb37aa",
+        "T+V 0.25m__s44": "f5aa902e9152eac10b1cab3ed058610c3445160e13273afa061fcbd6ee85ef13",
+        "T+V 0.15m__s42": "93b41b3b74978856efae7481b313a83d5ec31709a74644a04afc347ec5eef2cb",
+        "T+V 0.15m__s43": "51a680d16b497830c231fb713f279d84c64b8423a1750131291dd4dde482fbe6",
+        "T+V 0.15m__s44": "629b549afd969c6e07d2e2e502d4f87178805d1de7eb8e786c3773754d3e43ac",
+        "T+V detector grid__s42": "0288d10f7ef75c8720fb781bdcf8c93d364720e30f5f6a2249a37ddc7e653dba",
+        "T+V detector grid__s43": "87432da3f3aa4f7496ffcfe292bdccc98e0db8ac13786f592bfae34a1d54168f",
+        "T+V detector grid__s44": "c7cafe9009bc3f1c90671d6c3902d0a5030cdd0551c980d7df654abdcbc6cfc7",
+        "detector-voxel coverage__s42": "c356db3514b9324d240b57658ce8121e401b94df874549511d44c9d45544d5ff",
+        "detector-voxel coverage__s43": "b02f186d170efd5512d3343fa8d555e67282ec8d40cd49a3b7f6141f5f4d0b45",
+        "detector-voxel coverage__s44": "8e9b4f183e9c28e9fe631f098a5fea8273b348fe96aee65a360387b890dddfc6"
+      }
+    },
+    "2690c36281244c06b709e9f4eeb1317a": {
+      "scene": "scene-1100",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n015-2018-11-21-19-38-26+0800__LIDAR_TOP__1542800994896757.pcd.bin",
+      "timestamp": 1542800994896757,
+      "points": 277569,
+      "keyframe_points": 34752,
+      "global_from_lidar": [
+        [
+          -0.5405167158496548,
+          -0.8392825926631868,
+          -0.058706128638012924,
+          1320.4712757899906
+        ],
+        [
+          0.841319383655713,
+          -0.5387893700466855,
+          -0.04344777796236205,
+          903.1555563549705
+        ],
+        [
+          0.004834725666951022,
+          -0.07287485421772698,
+          0.9973293744047002,
+          1.7920143235033354
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          0.002033271791688551,
+          0.9997040585673611,
+          0.024241722087493377,
+          0.943713
+        ],
+        [
+          -0.999980529778975,
+          0.0021756571533340097,
+          -0.005848639064917931,
+          0.0
+        ],
+        [
+          -0.0058996498863628614,
+          -0.024229358222975842,
+          0.9996890178106995,
+          1.84023
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.13885024000001067,
+        "T+V 0.5m__s43": 0.14509684400002243,
+        "T+V 0.5m__s44": 0.14200474400001895,
+        "T+V 0.25m__s42": 0.14191196300004094,
+        "T+V 0.25m__s43": 0.14287758099999337,
+        "T+V 0.25m__s44": 0.14285439799999722,
+        "T+V 0.15m__s42": 0.14355027200002723,
+        "T+V 0.15m__s43": 0.14373893499998758,
+        "T+V 0.15m__s44": 0.142911024,
+        "T+V detector grid__s42": 0.15028713400005245,
+        "T+V detector grid__s43": 0.1453758420000213,
+        "T+V detector grid__s44": 0.14823356300001933,
+        "detector-voxel coverage__s42": 0.161633079000012,
+        "detector-voxel coverage__s43": 0.160813356999995,
+        "detector-voxel coverage__s44": 0.16104854700000715
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "2fc639738859289688cb114b116339dd973336f0dd4879c06f4fae30e98788cc",
+        "T+V 0.5m__s42": "085168f9fae23dfadd6419d5fc70f2ac1189ab0a9b7a9566002f53a090c4eacc",
+        "T+V 0.5m__s43": "a5f48c619b6531cbb8e30482b56172bf77836da41efa8ea067fdd33a2a911b16",
+        "T+V 0.5m__s44": "d1d97b216b83675381ef3e5bedb20864eb23594281f151c805d7cdfb382c86e6",
+        "T+V 0.25m__s42": "da47b699ea153afa029508666e62ce0341de4b285e1ea0f1475be20429682d8d",
+        "T+V 0.25m__s43": "6e3aaeec6f8b1f1ca035d5911f29b3bde656b5a517ba9c11c0b3aad70dbfade3",
+        "T+V 0.25m__s44": "206489afc7af17305ed30e7fe08cecedbbb149741d762ef5cd2179ec063aef27",
+        "T+V 0.15m__s42": "890cec5613fd7a0221bd34f65ecc98916d1de7995432a9f250525215946c5850",
+        "T+V 0.15m__s43": "72a749d13e07ac6e422725c6a698db48a6cb7eaf878a5590af7ee2ca8fffec12",
+        "T+V 0.15m__s44": "8f4e4ac6a2baef97a58eef610edb28af5d6ff13a8e9c469911f261c060342761",
+        "T+V detector grid__s42": "e69b976fb65c2e946dbf25c71b10a6bcbf6192657cabb5f6781d02852d7fce52",
+        "T+V detector grid__s43": "bc14c0ecb8c4349086696c0f8a5d32fae4b85476222c6f07e1596dc869eade71",
+        "T+V detector grid__s44": "3168be35e448e804c65d8a629b1b62913874749beea9c12337af9e8a87b376c5",
+        "detector-voxel coverage__s42": "2ccbb1ba4717c884c527a6f67c865d05bf9e852f8d761a568bd4737b5506ab2b",
+        "detector-voxel coverage__s43": "d569f7b105395018674522148dae7d4faf32e4fa6441dd0624e443d8263ae203",
+        "detector-voxel coverage__s44": "93f0e479cffe563b828b7741eadbbc5b3088d559a6a4781c4999593f86f04f0a"
+      }
+    },
+    "f2a6d0e38153467ba0d02706024e258d": {
+      "scene": "scene-1100",
+      "path": "/content/driveforge-work/nuscenes/samples/LIDAR_TOP/n015-2018-11-21-19-38-26+0800__LIDAR_TOP__1542801001447119.pcd.bin",
+      "timestamp": 1542801001447119,
+      "points": 277486,
+      "keyframe_points": 34688,
+      "global_from_lidar": [
+        [
+          -0.42702710802626476,
+          -0.9019817137126512,
+          -0.06385011463352111,
+          1319.5598796487625
+        ],
+        [
+          0.9042387947576827,
+          -0.4259788206508839,
+          -0.029903953117535072,
+          902.836281368676
+        ],
+        [
+          -0.00022597765027400685,
+          -0.07050554931968901,
+          0.9975113615639827,
+          1.7945281534707167
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ego_from_lidar": [
+        [
+          0.002033271791688551,
+          0.9997040585673611,
+          0.024241722087493377,
+          0.943713
+        ],
+        [
+          -0.999980529778975,
+          0.0021756571533340097,
+          -0.005848639064917931,
+          0.0
+        ],
+        [
+          -0.0058996498863628614,
+          -0.024229358222975842,
+          0.9996890178106995,
+          1.84023
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "selection_seconds": {
+        "full": 0.0,
+        "T+V 0.5m__s42": 0.16703664700003173,
+        "T+V 0.5m__s43": 0.13861952099995278,
+        "T+V 0.5m__s44": 0.1401562909999825,
+        "T+V 0.25m__s42": 0.1416978259999837,
+        "T+V 0.25m__s43": 0.14127791900000375,
+        "T+V 0.25m__s44": 0.14200508999999784,
+        "T+V 0.15m__s42": 0.1419826970000031,
+        "T+V 0.15m__s43": 0.14220708299995977,
+        "T+V 0.15m__s44": 0.14192351100001588,
+        "T+V detector grid__s42": 0.14482407299999522,
+        "T+V detector grid__s43": 0.14472400900001503,
+        "T+V detector grid__s44": 0.14596893199995975,
+        "detector-voxel coverage__s42": 0.159356908999996,
+        "detector-voxel coverage__s43": 0.15826787699995748,
+        "detector-voxel coverage__s44": 0.158069667999996
+      },
+      "foreground_points": null,
+      "selection_sha256": {
+        "full": "9d4499bdae9042e5fe8328160d4bfa6eaddbb7179251071d1f2e80d001571fbf",
+        "T+V 0.5m__s42": "9d0019b69bfc1564b5aa61b22e571e63f73d1a6b70b3ba689a9a5407b06d70fb",
+        "T+V 0.5m__s43": "02950a9b50f3e5b5ac7dc588a181ad3e7b2d96bb310e745f02316fb58f46092a",
+        "T+V 0.5m__s44": "de6bb2bb74b8f8ca9348a56a36dfe8bba28dfcff070bc7946a0fcba646319b8e",
+        "T+V 0.25m__s42": "25d70f2e01442a58126efa4ff1f0eba149a2fa908089cd49cddf4faed468583d",
+        "T+V 0.25m__s43": "062a3dafbef5d0cbf315d339c0e4c3784ceafeac3e996c3b8666d1f214118bd7",
+        "T+V 0.25m__s44": "2ad3ee6f9139001137b551ebf38749497ee5b1fd9e9c44b9a3d27cd8853dcbe1",
+        "T+V 0.15m__s42": "80e8adfbaf5b177a44062dcacaf8ae9abfddd8442f2657800333ae6c3a7c1528",
+        "T+V 0.15m__s43": "9d59839ca299b0fbfdd53e53fe77928e33fb95fbf1d2fab31b6cc2b469b680ba",
+        "T+V 0.15m__s44": "30d6906eceab0495993d3dbe31586b1eb3e3f161cb15f688ee0ba5417207f00d",
+        "T+V detector grid__s42": "6a8c75b2bd74d6ce63da45b9e782af6f1886aecbb74ca2662f6dab8206708d7d",
+        "T+V detector grid__s43": "e245acdd97bd72ad2a83e7dd76d743ed20ce909ef263c72af3b77a1aa563aee0",
+        "T+V detector grid__s44": "5089a4c18ffd2dca75b65a06292fccebdc50c004ba4983170f119a1ca04d20cc",
+        "detector-voxel coverage__s42": "26a1cd61961ba8dff38d1c56803da03c0cfcc9c16dc307bc451cc8e67e632414",
+        "detector-voxel coverage__s43": "810018538425ec77498308bd90c8b3c869752b769b0c56b3feb74e29ba02cad4",
+        "detector-voxel coverage__s44": "ec1f6599c294e65004e3a8f2451611f91f367dd7283af7e5b703f896c5951e59"
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "config": {
+    "name": "T+V 0.25m",
+    "keyframe_first": true,
+    "time_decay": 0.0,
+    "voxel_m": 0.25,
+    "distance_bands": false,
+    "voxel_origin": [
+      -54.0,
+      -54.0,
+      -5.0
+    ],
+    "recent_sweeps": false,
+    "coverage_first": false,
+    "keyframe_reps": false,
+    "detector_range": null,
+    "oracle": false
+  },
+  "seed": 42,
+  "repeats": 5,
+  "pipeline_repeats": 3,
+  "warmups": 1,
+  "frames": 81,
+  "reference": "/content/driveforge-work/project-8fa9ca199c58/reference/tv025_baseline.json",
+  "machine": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "cpu_count": 12,
+    "python": "3.10.19",
+    "torch": "2.1.0+cu118",
+    "cuda": "11.8",
+    "numpy": "1.26.4",
+    "mmdet3d": "1.4.0",
+    "mmcv": "2.1.0"
+  },
+  "python": "/content/driveforge-work/detector/env/bin/python"
+}

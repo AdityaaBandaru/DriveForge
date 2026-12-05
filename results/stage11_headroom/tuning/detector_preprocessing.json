@@ -1,0 +1,353 @@
+{
+  "settings": {
+    "voxel_type": "hard",
+    "voxel_size": [
+      0.075,
+      0.075,
+      0.2
+    ],
+    "point_cloud_range": [
+      -54.0,
+      -54.0,
+      -5.0,
+      54.0,
+      54.0,
+      3.0
+    ],
+    "max_num_points": 10,
+    "max_voxels": [
+      90000,
+      120000
+    ],
+    "runtime_max_voxels": 120000,
+    "voxel_encoder": {
+      "type": "HardSimpleVFE",
+      "num_features": 5
+    },
+    "test_pipeline": [
+      {
+        "type": "LoadPointsFromFile",
+        "coord_type": "LIDAR",
+        "load_dim": 5,
+        "use_dim": 5,
+        "backend_args": null
+      },
+      {
+        "type": "LoadPointsFromMultiSweeps",
+        "sweeps_num": 9,
+        "use_dim": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "pad_empty_sweeps": true,
+        "remove_close": true,
+        "backend_args": null
+      },
+      {
+        "type": "MultiScaleFlipAug3D",
+        "img_scale": [
+          1333,
+          800
+        ],
+        "pts_scale_ratio": 1,
+        "flip": false,
+        "transforms": [
+          {
+            "type": "GlobalRotScaleTrans",
+            "rot_range": [
+              0,
+              0
+            ],
+            "scale_ratio_range": [
+              1.0,
+              1.0
+            ],
+            "translation_std": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "type": "RandomFlip3D"
+          },
+          {
+            "type": "PointsRangeFilter",
+            "point_cloud_range": [
+              -54,
+              -54,
+              -5.0,
+              54,
+              54,
+              3.0
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Pack3DDetInputs",
+        "keys": [
+          "points"
+        ]
+      }
+    ],
+    "train_ann_file": "nuscenes_infos_train.pkl",
+    "val_ann_file": "nuscenes_infos_val.pkl"
+  },
+  "replica_grid": {
+    "voxel": [
+      0.075,
+      0.075,
+      0.2
+    ],
+    "range": [
+      -54.0,
+      -54.0,
+      -5.0,
+      54.0,
+      54.0,
+      3.0
+    ],
+    "max_points": 10,
+    "max_voxels": 120000
+  },
+  "checks": [
+    {
+      "token": "1e3d79dae62742a0ad64c91679863358",
+      "method": "full",
+      "rows": 267610,
+      "rows_after_pipeline": 246469,
+      "replica_in_range": 246469,
+      "voxels": 100888,
+      "replica_voxels": 100888,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 6.103515630684342e-06
+    },
+    {
+      "token": "1e3d79dae62742a0ad64c91679863358",
+      "method": "T+V 0.5m__s42",
+      "rows": 66902,
+      "rows_after_pipeline": 57136,
+      "replica_in_range": 57136,
+      "voxels": 35324,
+      "replica_voxels": 35324,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 3.051757815342171e-06
+    },
+    {
+      "token": "1e3d79dae62742a0ad64c91679863358",
+      "method": "T+V 0.25m__s42",
+      "rows": 66902,
+      "rows_after_pipeline": 56226,
+      "replica_in_range": 56226,
+      "voxels": 38111,
+      "replica_voxels": 38111,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 3.814697265625e-06
+    },
+    {
+      "token": "1e3d79dae62742a0ad64c91679863358",
+      "method": "T+V 0.15m__s42",
+      "rows": 66902,
+      "rows_after_pipeline": 59566,
+      "replica_in_range": 59566,
+      "voxels": 40442,
+      "replica_voxels": 40442,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 3.051757815342171e-06
+    },
+    {
+      "token": "1e3d79dae62742a0ad64c91679863358",
+      "method": "T+V detector grid__s42",
+      "rows": 66902,
+      "rows_after_pipeline": 61377,
+      "replica_in_range": 61377,
+      "voxels": 41375,
+      "replica_voxels": 41375,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 3.051757815342171e-06
+    },
+    {
+      "token": "1e3d79dae62742a0ad64c91679863358",
+      "method": "detector-voxel coverage__s42",
+      "rows": 66902,
+      "rows_after_pipeline": 66902,
+      "replica_in_range": 66902,
+      "voxels": 66902,
+      "replica_voxels": 66902,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 0.0
+    },
+    {
+      "token": "348c8122f47349429a6cd694dcac86e6",
+      "method": "full",
+      "rows": 271959,
+      "rows_after_pipeline": 260067,
+      "replica_in_range": 260067,
+      "voxels": 82680,
+      "replica_voxels": 82680,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 6.781684021461842e-06
+    },
+    {
+      "token": "348c8122f47349429a6cd694dcac86e6",
+      "method": "T+V 0.5m__s42",
+      "rows": 67990,
+      "rows_after_pipeline": 64667,
+      "replica_in_range": 64667,
+      "voxels": 36728,
+      "replica_voxels": 36728,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 5.0862630303072365e-06
+    },
+    {
+      "token": "348c8122f47349429a6cd694dcac86e6",
+      "method": "T+V 0.25m__s42",
+      "rows": 67990,
+      "rows_after_pipeline": 63552,
+      "replica_in_range": 63552,
+      "voxels": 38524,
+      "replica_voxels": 38524,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 6.103515630684342e-06
+    },
+    {
+      "token": "348c8122f47349429a6cd694dcac86e6",
+      "method": "T+V 0.15m__s42",
+      "rows": 67990,
+      "rows_after_pipeline": 63267,
+      "replica_in_range": 63267,
+      "voxels": 42188,
+      "replica_voxels": 42188,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 5.0862630303072365e-06
+    },
+    {
+      "token": "348c8122f47349429a6cd694dcac86e6",
+      "method": "T+V detector grid__s42",
+      "rows": 67990,
+      "rows_after_pipeline": 64849,
+      "replica_in_range": 64849,
+      "voxels": 42893,
+      "replica_voxels": 42893,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 5.0862630303072365e-06
+    },
+    {
+      "token": "348c8122f47349429a6cd694dcac86e6",
+      "method": "detector-voxel coverage__s42",
+      "rows": 67990,
+      "rows_after_pipeline": 67990,
+      "replica_in_range": 67990,
+      "voxels": 67990,
+      "replica_voxels": 67990,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 0.0
+    },
+    {
+      "token": "9c7c7d5d109c40fcaecd3c422d37b4f6",
+      "method": "full",
+      "rows": 267656,
+      "rows_after_pipeline": 242509,
+      "replica_in_range": 242509,
+      "voxels": 110080,
+      "replica_voxels": 110080,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 6.539481034906203e-06
+    },
+    {
+      "token": "9c7c7d5d109c40fcaecd3c422d37b4f6",
+      "method": "T+V 0.5m__s42",
+      "rows": 66914,
+      "rows_after_pipeline": 58582,
+      "replica_in_range": 58582,
+      "voxels": 38150,
+      "replica_voxels": 38150,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 5.0862630303072365e-06
+    },
+    {
+      "token": "9c7c7d5d109c40fcaecd3c422d37b4f6",
+      "method": "T+V 0.25m__s42",
+      "rows": 66914,
+      "rows_after_pipeline": 57225,
+      "replica_in_range": 57225,
+      "voxels": 40002,
+      "replica_voxels": 40002,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 3.814697265625e-06
+    },
+    {
+      "token": "9c7c7d5d109c40fcaecd3c422d37b4f6",
+      "method": "T+V 0.15m__s42",
+      "rows": 66914,
+      "rows_after_pipeline": 59429,
+      "replica_in_range": 59429,
+      "voxels": 41380,
+      "replica_voxels": 41380,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 3.051757815342171e-06
+    },
+    {
+      "token": "9c7c7d5d109c40fcaecd3c422d37b4f6",
+      "method": "T+V detector grid__s42",
+      "rows": 66914,
+      "rows_after_pipeline": 60646,
+      "replica_in_range": 60646,
+      "voxels": 42183,
+      "replica_voxels": 42183,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 3.051757815342171e-06
+    },
+    {
+      "token": "9c7c7d5d109c40fcaecd3c422d37b4f6",
+      "method": "detector-voxel coverage__s42",
+      "rows": 66914,
+      "rows_after_pipeline": 66914,
+      "replica_in_range": 66914,
+      "voxels": 66914,
+      "replica_voxels": 66914,
+      "same_voxel_set": true,
+      "same_creation_order": true,
+      "same_counts": true,
+      "max_mean_difference": 0.0
+    }
+  ]
+}

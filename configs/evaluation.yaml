@@ -1,0 +1,62 @@
+# Evaluation protocols used in DriveForge V1.
+#
+# Results from different protocols are never pooled: they differ in frames,
+# seeds, metric definition and hardware. results/README.md lists which saved
+# files belong to which protocol.
+
+# Pilot matcher (driveforge.metrics.pilot_metrics), used by stages 6-10.
+pilot_matching:
+  score_threshold: 0.30         # predictions below this score are ignored
+  match_distance_m: 2.0         # strict: centre distance must be below this
+  classes_reported: [car, pedestrian]
+
+# nuScenes-style AP (driveforge.evaluation), used by stage 11. Same matching
+# rule as the devkit, but with the project's ground-truth filter and frames.
+nuscenes_style_ap:
+  distance_thresholds_m: [0.5, 1.0, 2.0, 4.0]
+  min_recall: 0.1
+  min_precision: 0.1
+  bootstrap: {draws: 1000, block_frames: 5, seed: 0}
+
+protocols:
+  pilot:
+    description: Five Full25 mini_val keyframes (scene-0103, scene-0916)
+    frames: 5
+    seeds: [42, 43, 44, 45, 46]
+    metric: pilot_matching
+    results: results/stage06_pilot, results/stage08_10_sampling_study
+
+  expanded:
+    description: The other 74 ten-sweep mini_val keyframes
+    frames: 74
+    seeds: [42, 43, 44]
+    metric: pilot_matching
+    results: results/stage08_10_sampling_study
+
+  headroom_heldout:
+    description: >-
+      All 158 ten-sweep keyframes of the four mini scenes outside the official
+      nuScenes train split (scene-0103, scene-0553, scene-0796, scene-0916);
+      cars and pedestrians only
+    frames: 158
+    seeds: [42, 43, 44]
+    metric: nuscenes_style_ap
+    results: results/stage11_headroom
+
+  official_mini_val:
+    description: >-
+      Every mini_val sample (81, including the two scene starts with fewer than
+      ten sweeps), scored by nuscenes-devkit 1.2.0 with detection_cvpr_2019,
+      all ten classes
+    frames: 81
+    seeds: [42]
+    metric: official nuScenes mAP and NDS
+    results: results/official_mini_val
+
+  latency:
+    description: >-
+      The 81 official mini_val frames with seed 42, NVIDIA A100-SXM4-40GB,
+      12-core Intel Xeon host; 1 warm-up, 5 timed repeats (3 for end to end)
+    frames: 81
+    seeds: [42]
+    results: results/stage12_latency

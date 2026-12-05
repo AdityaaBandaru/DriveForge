@@ -1,0 +1,55 @@
+# Point-selection configurations for the fixed 25% budget.
+#
+# Every entry becomes a driveforge.sampling.SamplerConfig. Fields left out keep
+# their defaults, so an entry with only a name is uniform random sampling.
+# Lists become tuples. Coordinates are in the LiDAR frame of the current sweep
+# (x forward, y left, z up, metres).
+#
+# These values reproduce the saved experiments exactly. Changing one changes
+# which rows are selected; tests/test_config.py pins them to the values that
+# produced the results in results/.
+
+# Default pipeline: keyframe-first + 0.25 m voxel coverage ("T+V 0.25m").
+# The voxel grid starts at CenterPoint's point-cloud range corner, so its cells
+# line up with the detector's own 0.075 m x 0.075 m x 0.2 m voxels.
+default:
+  name: T+V 0.25m
+  keyframe_first: true
+  voxel_m: 0.25
+  voxel_origin: [-54.0, -54.0, -5.0]
+
+default_seed: 42
+
+experiments:
+  # Stages 7-10: one component at a time, tuned on mini_train.
+  single_component:
+    - {name: uniform}
+    - {name: keyframe_first, keyframe_first: true}
+    - {name: time_l2, time_decay: 2.0}
+    - {name: time_l5, time_decay: 5.0}
+    - {name: time_l10, time_decay: 10.0}
+    - {name: voxel_0.5m, voxel_m: 0.5}
+    - {name: voxel_1m, voxel_m: 1.0}
+    - {name: voxel_2m, voxel_m: 2.0}
+    - {name: distance, distance_bands: true}
+
+  # Stage 11: detector-aligned variants, recent sweeps and the label oracle.
+  headroom:
+    - {name: uniform}
+    - {name: T+V 0.5m, keyframe_first: true, voxel_m: 0.5}
+    - {name: T+V 0.25m, keyframe_first: true, voxel_m: 0.25, voxel_origin: [-54.0, -54.0, -5.0]}
+    - {name: T+V 0.15m, keyframe_first: true, voxel_m: 0.15, voxel_origin: [-54.0, -54.0, -5.0]}
+    - name: T+V detector grid
+      keyframe_first: true
+      voxel_m: [0.075, 0.075, 0.2]
+      voxel_origin: [-54.0, -54.0, -5.0]
+    - name: detector-voxel coverage
+      keyframe_first: true
+      voxel_m: [0.075, 0.075, 0.2]
+      voxel_origin: [-54.0, -54.0, -5.0]
+      coverage_first: true
+      keyframe_reps: true
+      detector_range: [-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]
+    - {name: recent sweeps, recent_sweeps: true}
+    # Uses ground-truth boxes. A diagnostic of available headroom, not a deployable method.
+    - {name: oracle GT+1m, keyframe_first: true, voxel_m: 0.5, oracle: true}

@@ -1,4 +1,11 @@
-"""Run only with the pinned CenterPoint interpreter."""
+"""Detector worker: run CenterPoint on every saved selection of a run folder.
+
+Run only with the pinned CenterPoint interpreter, for example
+    python -m driveforge.pilot_detector --base DET --out RUN --clouds CLOUDS
+It reads RUN/selection.json and RUN/selection/<token>.npz (written by
+study.prepare_selection or the pilot stage) and writes
+RUN/predictions/<method>/<token>.npz. Every study uses this worker.
+"""
 import argparse
 from importlib.metadata import version
 from pathlib import Path
@@ -47,7 +54,7 @@ def run_detector(base, out, clouds, repeats=3):
                 target.mkdir(parents=True, exist_ok=True)
                 np.savez_compressed(target / f"{token}.npz", boxes=boxes, scores=scores,
                                     labels=labels, seconds=seconds, post_range=post_range)
-                print(f"{i+1}/{len(selection['tokens'])} {method:8} {token[:8]}  "
+                print(f"{i + 1}/{len(selection['tokens'])} {method:8} {token[:8]}  "
                       f"{len(retained):,} rows  {len(scores)} boxes", flush=True)
 
 

@@ -1,10 +1,17 @@
-"""Point selection for the fixed 25% experiment."""
+"""Distance-band quotas and the hybrid learned-geometric selector of the original pilot.
+
+The hybrid keeps budget(N) rows split across the 0-20 m, 20-40 m and 40 m+
+bands in proportion to their point counts. Inside each band it ranks points by
+0.8 x (PointNet++ score rank) + 0.2 / sqrt(points in the point's 1 m voxel)
+and reserves up to 30% of the band quota for the best point of distinct voxels.
+"""
 import numpy as np
 
 from .contracts import budget, check_cloud
 
 
 def band_quotas(points):
+    """Band of every row (0: <20 m, 1: 20-40 m, 2: >=40 m horizontal range) and each band's share of the budget."""
     bands = np.searchsorted((20., 40.), np.linalg.norm(points[:, :2], axis=1), side="right")
     counts = np.bincount(bands, minlength=3)
     # Give leftover rows to the largest fractional remainders.
@@ -15,6 +22,7 @@ def band_quotas(points):
 
 
 def hybrid_select(points, scores):
+    """Hybrid selection from one PointNet++ logit per row."""
     check_cloud(points)
     if scores.shape != (len(points),) or not np.isfinite(scores).all():
         raise ValueError("Expected one finite logit per original row")

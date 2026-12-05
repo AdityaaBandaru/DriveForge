@@ -16,6 +16,7 @@ saved stage 11 run.
 import argparse
 import hashlib
 from importlib.metadata import version
+import os
 from pathlib import Path
 import platform
 import sys
@@ -25,13 +26,10 @@ from types import SimpleNamespace
 import numpy as np
 import torch
 
+from .config import DEFAULT_CONFIG as CONFIG, DEFAULT_SEED as SEED
 from .contracts import budget, read_json, select_rows, write_json
 from .fast_sampling import TorchSelector, select_points_fast
-from .sampling import SamplerConfig, select_points
-from .voxels import DETECTOR
-
-CONFIG = SamplerConfig("T+V 0.25m", keyframe_first=True, voxel_m=0.25, voxel_origin=DETECTOR.range[:3])
-SEED = 42
+from .sampling import select_points
 
 
 def index_digest(idx):
@@ -73,10 +71,10 @@ def peak_mib(fn):
 def machine():
     cpu = platform.processor()
     try:
-        cpu = next(l.split(":", 1)[1].strip() for l in open("/proc/cpuinfo") if l.startswith("model name"))
+        with open("/proc/cpuinfo") as info:
+            cpu = next(line.split(":", 1)[1].strip() for line in info if line.startswith("model name"))
     except (OSError, StopIteration):
         pass
-    import os
     return dict(gpu=torch.cuda.get_device_name(), cpu=cpu, cpu_count=os.cpu_count(),
                 python=platform.python_version(), torch=torch.__version__, cuda=torch.version.cuda,
                 numpy=np.__version__, mmdet3d=version("mmdet3d"), mmcv=version("mmcv"))
@@ -141,7 +139,8 @@ def run(base, clouds, tokens, reference, out, repeats=5, pipeline_repeats=3):
         _, row["detector_full_peak_mib"] = peak_mib(lambda: infer(full_batch))
         row["selected_prediction_sha256"] = prediction_digest(*selected_pred)
         row["full_prediction_sha256"] = prediction_digest(*full_pred)
-        row["selected_predictions_match_saved"] = row["selected_prediction_sha256"] == saved[token]["selected_predictions"]
+        row["selected_predictions_match_saved"] = (row["selected_prediction_sha256"]
+                                                   == saved[token]["selected_predictions"])
         row["full_predictions_match_saved"] = row["full_prediction_sha256"] == saved[token]["full_predictions"]
         row["selected_boxes"] = len(selected_pred[1])
 

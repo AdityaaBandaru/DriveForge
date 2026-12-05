@@ -1,0 +1,470 @@
+{
+  "status": "complete",
+  "sample_tokens": [
+    "0bb62a68055249e381b039bf54b0ccf8",
+    "3950bd41f74548429c0f7700ff3d8269",
+    "5b03af7a953245b5a3b23191ed4da62a",
+    "6ff9723a60bf4e14b328b3b19f04dc32",
+    "b4ff30109dd14c89b24789dc5713cf8c"
+  ],
+  "methods": [
+    "full",
+    "random",
+    "learned",
+    "hybrid"
+  ],
+  "score_at_least": 0.3,
+  "match_distance_strictly_below_m": 2.0,
+  "class_order": [
+    "car",
+    "truck",
+    "construction_vehicle",
+    "bus",
+    "trailer",
+    "barrier",
+    "motorcycle",
+    "bicycle",
+    "pedestrian",
+    "traffic_cone"
+  ],
+  "source_sha256": "c674cf0de5c6aed91d19e86810240cd78b1c452e648c96e7bc93bce63eab8fc3",
+  "headroom": {
+    "tuning_frames": [
+      "1e3d79dae62742a0ad64c91679863358",
+      "4246e57f018745c9b2bc68feb3d71b58",
+      "576f17c305324ed7bf460f0110617355",
+      "ba2491f55619445e9d2e472f39f3b01b",
+      "348c8122f47349429a6cd694dcac86e6",
+      "a5addc41b07842768a2183abdd01cff8",
+      "384e26fb47f94faea344766bb26f987a",
+      "29796060110c4163b07f06eff4af0753",
+      "9c7c7d5d109c40fcaecd3c422d37b4f6",
+      "98fa81992fb04e799c329eca220e7164",
+      "2690c36281244c06b709e9f4eeb1317a",
+      "f2a6d0e38153467ba0d02706024e258d"
+    ],
+    "evaluation_frames": [
+      "3950bd41f74548429c0f7700ff3d8269",
+      "c5f58c19249d4137ae063b0e9ecd8b8e",
+      "700c1a25559b4433be532de3475e58a9",
+      "747aa46b9a4641fe90db05d97db2acea",
+      "f4f86af4da3b49e79497deda5c5f223a",
+      "6832e717621341568c759151b5974512",
+      "c59e60042a8643e899008da2e446acca",
+      "fa65a298c01f44e7a182bbf9e5fe3697",
+      "a98fba72bde9433fb882032d18aedb2e",
+      "b6b0d9f2f2e14a3aaa2c8aedeb1edb69",
+      "796b1988dd254f74bf2fb19ba9c5b8c6",
+      "0d0700a2284e477db876c3ee1d864668",
+      "de7593d76648450e947ba0c203dee1b0",
+      "f753d3f87e5b40af87ff2cbf7c8e7082",
+      "b22fa0b3c34f47b6a360b60f35d5d567",
+      "0a0d6b8c2e884134a3b48df43d54c36a",
+      "8e9c2cba0ee74056aa3746e8391d54a9",
+      "fdc39b23ab4242eda6ec5e1e6574fe33",
+      "9ee4020153674b9e9943d395ff8cfdf3",
+      "5b03af7a953245b5a3b23191ed4da62a",
+      "d0ecf474e0e64950aa265cd44b9c9d75",
+      "456ec36cb4a44ca78f36fbd90c0c34fa",
+      "6bfd42cf0aba4f1a94ec11fa43e2dd92",
+      "0af0feb5b1394b928dd13d648de898f5",
+      "61d9340c5ad8418dafe7a4af1b96e6b9",
+      "9e7683e8586542a1b6032980c45f15ce",
+      "cc57c1ea80fe46a7abddfdb15654c872",
+      "4cf5d6c3f6ab42aab23f67b5a9782d1a",
+      "6d9984d09d52479e837da2fd09e192cc",
+      "38a28a3aaf2647f2a8c0e90e31267bf8",
+      "6402fd1ffaf041d0b9162bd92a7ba0a2",
+      "ce94ef7a0522468e81c0e2b3a2f1e12d",
+      "9fcdc52b791045e99c623c5fc643331f",
+      "1c9a906c40f6417bbe1cea06d6e55501",
+      "a771effa2a2648d78096c3e92b95b129",
+      "b9ea04a6121d4a8bb00199b885aa5ef0",
+      "87e772078a494d42bd34cd16172808bc",
+      "f40544fd4f5d42abbcfa948eeaf86850",
+      "281b92269fd648d4b52d06ac06ca6d65",
+      "5bbeb4e68d51413f81a370cb33ef27fb",
+      "e9a1c915c0d641d0b0a3019112a1ee90",
+      "f5b8088835f247b8a5434a9f0daadc20",
+      "2021b6b367984ad7b18464a550d0ae8d",
+      "7315022fc89147a6afc7f978601f8f38",
+      "dc03fe4e0a374592af7701c66d5276c4",
+      "b7f64f73e8a548488e6d85d9b0e13242",
+      "6dabc0fb1df045558f802246dd186b3f",
+      "82597244941b4e79aa3e1e9cc6386f8b",
+      "8bf071b1b92c4ff1bd5016bfb30de3f7",
+      "b8766f4291d5449d95bab459ca724ad8",
+      "dde297c8e12f44c4bc2f2c80e49d2b5a",
+      "a0462df7186d4ca99ef58f455d53a42c",
+      "d7bea9a3552b40e29d42324108dff575",
+      "3ffc4360d1084e6eae5067e87d79503f",
+      "05bc09f952ab4cf8b754405f20d503c5",
+      "a860c02c06e54d9dbe83ce7b694f6c17",
+      "6873840fc1df4796a7b959e13e9fb78a",
+      "4ae9c033164e4e01a0392672686d095c",
+      "ecd49e3c38624c77b8aac8df445d49ba",
+      "ac452a60e8b34a7080c938c904b23057",
+      "27900b9c3cfb48ed8b49087098d4a15a",
+      "c4f9b75136384ec4a76c4adfc28b4259",
+      "a572dd2e95e94e4db66bb5dbfaf870b5",
+      "313a60afcab5481a94a4815e0d1a6496",
+      "d2ae3c5bbb5343a393882b44d56f8da3",
+      "59bd7a9fae8a45bcb76f1847cf09e000",
+      "37535cd306954669a2b21578573b93e3",
+      "3a064c48e47b489a8b442b8081f877b6",
+      "d3c0bbf933594f7184e20d761b6416f4",
+      "31812a5e8d514b5f8d2fbc50fc007475",
+      "32e2619879854a83953c08ec8557f3bb",
+      "4d7cf1ad5f9c4842bb6f135e058deed4",
+      "c143943fd6e246448eab88ce1a0aeda9",
+      "47188ae2bc8c4faf83c909b135701176",
+      "a5f101af325144bd8b8f67694766e255",
+      "6f114ec641f8426399b69e844c0dfd62",
+      "ed5b84e7ea6f434e99d7816b37d15f2f",
+      "739b12938d0e410d9b8fc832dfad5510",
+      "dcbe451d383e450786aaad04ab9d3790",
+      "d6b0de49811b4d1b86a0933719c0c44a",
+      "6d5d0e60cbf4429d8b6cfa055924e5ca",
+      "a51146d2b181450292623ec03ade9f03",
+      "092051710b7b4d9294e98dcb3f0f7be1",
+      "feaef544d11646ed806b53d9e1f39cd9",
+      "dca2cc206bb34bc197ae8ebdaed22f35",
+      "fe42b85d7f7a4107b650ffa993a4fbff",
+      "fe2a163b8948451b95fa48e21e1988ce",
+      "3a7aa284dd9d485d8effc20db8cda140",
+      "f218a2b4fa6941f7ac3798adc72126e8",
+      "17723c0411434e48875a93de4db0ecba",
+      "7fd597745c26471ab336b3dd41a5f6dc",
+      "19f02e3faab4412988f28d419e1727fa",
+      "312cd4d3bef1476a9211d3dab50dd0b7",
+      "4aaaf68b9f9f45968a4e862eb03e17ea",
+      "639a4120779f44bb9cf41be3e8612e36",
+      "b2f333255d574bebb6f170beaab6a824",
+      "0106a9b8e65f4ad1867b44591aeed8b0",
+      "4786b3c0d0a24c8b86b0676d32dd5919",
+      "4ee219c4638949de9d994bc792fd0a69",
+      "ac9af15d1aba4f5786877dde9f0b1c93",
+      "61d47d1198184bfdaa6777e9448d825d",
+      "f1fd429830e3437db4ba03ba851f0015",
+      "7df1288fed8a403b8e7a35112b392d7c",
+      "264c5f3a04744d53a72fd07c1bb6a724",
+      "bc0040070bcc4233a057bb293f5f6444",
+      "269ccf1fe399403c914e1f649d2a8ca2",
+      "59b32981037042eda1fed3c1026fbaba",
+      "1dba6570f0774b5cb87de6694bb338c0",
+      "3e7ed5cf0b4541e4a0e1b109dfea89cf",
+      "be1494c7762c43ca88010f366997a586",
+      "b422bd971acf483592e367c2c5057a60",
+      "fa51f1910942494cbe396640010fea64",
+      "26e594c412e84bdda76e344933fe305a",
+      "78e778e7e6c84dc59c0436a4d6ff5032",
+      "9966278ad296494598a9e5fba07926e0",
+      "225aa2795d63442ebc496cd0c49d3bdb",
+      "de9432d4fc7a4e5a985e2bc628eb614c",
+      "63c24b51feb94f14bec29022dae4975d",
+      "0bb62a68055249e381b039bf54b0ccf8",
+      "07fad91090c746ccaa1b2bdb55329e20",
+      "ae5004bf4ebb4db0a84cb3c27bd398d1",
+      "ac8b4d49731d43289579f014cb7c97ef",
+      "c1eed31234b94e9f8e22fbf3428b0ac2",
+      "edba7d0cf1c64d2a9c8a5ebddab507a9",
+      "a5afebb0aa5e4d7c95665788ce51ec58",
+      "5b7cb170eee6468aa1fdbd3abcf63c5a",
+      "d8251bbc2105497ab8ec80827d4429aa",
+      "048a45dd2cf54aa5808d8ccc85731d44",
+      "858a1ece22cf45d9bc71e42336604b78",
+      "372725a4b00e49c78d6d0b1c4a38b6e0",
+      "61a7bd24f88a46c2963280d8b13ac675",
+      "609d5177362340458a3bfd4949cd1e64",
+      "b1303058fa624645b753d7283d70de45",
+      "a19a80c905674faab7203a3a4e0f5246",
+      "b6c420c3a5bd4a219b1cb82ee5ea0aa7",
+      "8092909473464f80b9f791a4d31ddcb8",
+      "e174cb43655f49dab7ffa27b973670e3",
+      "6ff9723a60bf4e14b328b3b19f04dc32",
+      "06be0e3b665c44fa8d17d9f4770bdf9c",
+      "9150678870764c1b87a649a25939c61b",
+      "8573a885a7cb41d185c05029eeb9a54e",
+      "55c258972acb4300a3a6077a531ab050",
+      "44237858a539457da65822bfcf58c414",
+      "8cd36e9531fb4eba8e6ac1d666c4641c",
+      "7bebe3c9be714f02837f8617c56df122",
+      "4b894442c95141f9affd731d9da7b43c",
+      "e00dc15130dc44e796687baadd076ae4",
+      "e63b83b436a0479db7362338cdfab118",
+      "c567f9b8e9f34817acdc9c49d791c557",
+      "8e352d4a6c6f40c8ad4f10a3d2c3f158",
+      "841dd6709e9b4d7c9d6bf888f1fe6d7e",
+      "e54b784a608644a2804fcf800c7499f7",
+      "a1289b27ca1d41deb6fc982be9a3d03c",
+      "e6e877f31dd447199b56cae07f86daad",
+      "cb4e6195faad467094fbd4d0a9e960e9",
+      "7f594234e8034228b1a7d727f1981e09",
+      "9cdbf5ff7f294549aea0a4307e5d104a",
+      "b4ff30109dd14c89b24789dc5713cf8c"
+    ],
+    "held_out_scenes": [
+      "scene-0103",
+      "scene-0553",
+      "scene-0796",
+      "scene-0916"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "recommended": "detector-voxel coverage",
+    "configs": [
+      {
+        "name": "uniform",
+        "keyframe_first": false,
+        "time_decay": 0.0,
+        "voxel_m": null,
+        "distance_bands": false,
+        "voxel_origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "recent_sweeps": false,
+        "coverage_first": false,
+        "keyframe_reps": false,
+        "detector_range": null,
+        "oracle": false
+      },
+      {
+        "name": "T+V 0.5m",
+        "keyframe_first": true,
+        "time_decay": 0.0,
+        "voxel_m": 0.5,
+        "distance_bands": false,
+        "voxel_origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "recent_sweeps": false,
+        "coverage_first": false,
+        "keyframe_reps": false,
+        "detector_range": null,
+        "oracle": false
+      },
+      {
+        "name": "T+V 0.25m",
+        "keyframe_first": true,
+        "time_decay": 0.0,
+        "voxel_m": 0.25,
+        "distance_bands": false,
+        "voxel_origin": [
+          -54.0,
+          -54.0,
+          -5.0
+        ],
+        "recent_sweeps": false,
+        "coverage_first": false,
+        "keyframe_reps": false,
+        "detector_range": null,
+        "oracle": false
+      },
+      {
+        "name": "T+V 0.15m",
+        "keyframe_first": true,
+        "time_decay": 0.0,
+        "voxel_m": 0.15,
+        "distance_bands": false,
+        "voxel_origin": [
+          -54.0,
+          -54.0,
+          -5.0
+        ],
+        "recent_sweeps": false,
+        "coverage_first": false,
+        "keyframe_reps": false,
+        "detector_range": null,
+        "oracle": false
+      },
+      {
+        "name": "T+V detector grid",
+        "keyframe_first": true,
+        "time_decay": 0.0,
+        "voxel_m": [
+          0.075,
+          0.075,
+          0.2
+        ],
+        "distance_bands": false,
+        "voxel_origin": [
+          -54.0,
+          -54.0,
+          -5.0
+        ],
+        "recent_sweeps": false,
+        "coverage_first": false,
+        "keyframe_reps": false,
+        "detector_range": null,
+        "oracle": false
+      },
+      {
+        "name": "detector-voxel coverage",
+        "keyframe_first": true,
+        "time_decay": 0.0,
+        "voxel_m": [
+          0.075,
+          0.075,
+          0.2
+        ],
+        "distance_bands": false,
+        "voxel_origin": [
+          -54.0,
+          -54.0,
+          -5.0
+        ],
+        "recent_sweeps": false,
+        "coverage_first": true,
+        "keyframe_reps": true,
+        "detector_range": [
+          -54.0,
+          -54.0,
+          -5.0,
+          54.0,
+          54.0,
+          3.0
+        ],
+        "oracle": false
+      },
+      {
+        "name": "recent sweeps",
+        "keyframe_first": false,
+        "time_decay": 0.0,
+        "voxel_m": null,
+        "distance_bands": false,
+        "voxel_origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "recent_sweeps": true,
+        "coverage_first": false,
+        "keyframe_reps": false,
+        "detector_range": null,
+        "oracle": false
+      },
+      {
+        "name": "oracle GT+1m",
+        "keyframe_first": true,
+        "time_decay": 0.0,
+        "voxel_m": 0.5,
+        "distance_bands": false,
+        "voxel_origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "recent_sweeps": false,
+        "coverage_first": false,
+        "keyframe_reps": false,
+        "detector_range": null,
+        "oracle": true
+      }
+    ],
+    "detector_preprocessing": {
+      "voxel_type": "hard",
+      "voxel_size": [
+        0.075,
+        0.075,
+        0.2
+      ],
+      "point_cloud_range": [
+        -54.0,
+        -54.0,
+        -5.0,
+        54.0,
+        54.0,
+        3.0
+      ],
+      "max_num_points": 10,
+      "max_voxels": [
+        90000,
+        120000
+      ],
+      "runtime_max_voxels": 120000,
+      "voxel_encoder": {
+        "type": "HardSimpleVFE",
+        "num_features": 5
+      },
+      "test_pipeline": [
+        {
+          "type": "LoadPointsFromFile",
+          "coord_type": "LIDAR",
+          "load_dim": 5,
+          "use_dim": 5,
+          "backend_args": null
+        },
+        {
+          "type": "LoadPointsFromMultiSweeps",
+          "sweeps_num": 9,
+          "use_dim": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "pad_empty_sweeps": true,
+          "remove_close": true,
+          "backend_args": null
+        },
+        {
+          "type": "MultiScaleFlipAug3D",
+          "img_scale": [
+            1333,
+            800
+          ],
+          "pts_scale_ratio": 1,
+          "flip": false,
+          "transforms": [
+            {
+              "type": "GlobalRotScaleTrans",
+              "rot_range": [
+                0,
+                0
+              ],
+              "scale_ratio_range": [
+                1.0,
+                1.0
+              ],
+              "translation_std": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "type": "RandomFlip3D"
+            },
+            {
+              "type": "PointsRangeFilter",
+              "point_cloud_range": [
+                -54,
+                -54,
+                -5.0,
+                54,
+                54,
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Pack3DDetInputs",
+          "keys": [
+            "points"
+          ]
+        }
+      ],
+      "train_ann_file": "nuscenes_infos_train.pkl",
+      "val_ann_file": "nuscenes_infos_val.pkl"
+    }
+  }
+}

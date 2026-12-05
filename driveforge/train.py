@@ -1,4 +1,9 @@
-"""Train only on the eight mini_train scenes. Fixed epoch count, no mini_val tuning."""
+"""Train the PointNet++ selector on the eight mini_train scenes.
+
+Fixed epoch count and no tuning on mini_val. The shipped checkpoint
+(starter/selector.pt) came from the defaults below: 6 frames per scene,
+3 epochs, 8,192 supervised current-sweep points per frame, seed 42.
+"""
 import argparse
 from dataclasses import asdict
 from pathlib import Path
@@ -15,6 +20,7 @@ from .contracts import TRAIN, VAL, seed_all, sha256, write_json
 from .data import Mini, keyframe_labels
 from .selector import Selector, Geometry
 
+
 def training_tokens(data, per_scene, seed):
     rng = np.random.default_rng(seed)
     tokens = []
@@ -25,6 +31,7 @@ def training_tokens(data, per_scene, seed):
         n = min(per_scene, len(eligible))
         tokens.extend(sorted(rng.choice(eligible, n, replace=False).tolist()))
     return tokens
+
 
 def train(data, out, device="cpu", epochs=3, per_scene=6, queries=8192, seed=42):
     if min(epochs, per_scene, queries) <= 0:
@@ -63,16 +70,18 @@ def train(data, out, device="cpu", epochs=3, per_scene=6, queries=8192, seed=42)
             loss_sum += loss.item()
             positives += int(labels[rows].sum())
             total += len(rows)
-        record["losses"].append(dict(epoch=epoch + 1, mean_bce=loss_sum/len(tokens),
+        record["losses"].append(dict(epoch=epoch + 1, mean_bce=loss_sum / len(tokens),
                                      positive_rows=positives, supervised_rows=total))
-        print(f"Epoch {epoch+1}/{epochs} {record['losses'][-1]} ({time.perf_counter()-start:.1f}s)", flush=True)
+        print(f"Epoch {epoch + 1}/{epochs} {record['losses'][-1]} ({time.perf_counter() - start:.1f}s)", flush=True)
     tmp = out / "selector.pt.partial"
-    torch.save({"weights":model.state_dict(), "training":record}, tmp)
+    torch.save({"weights": model.state_dict(), "training": record}, tmp)
     os.replace(tmp, out / "selector.pt")
-    write_json(out / "training.json", {**record, "checkpoint_sha256":sha256(out / "selector.pt")})
+    write_json(out / "training.json", {**record, "checkpoint_sha256": sha256(out / "selector.pt")})
     return model
 
+
 def load_selector(path, device):
+    """Load a checkpoint written by train() and check its format and scene split."""
     payload = torch.load(path, map_location=device, weights_only=True)
     rec = payload["training"]
     if rec["format"] != 1 or tuple(rec["train_scenes"]) != TRAIN or tuple(rec["heldout_scenes"]) != VAL:
@@ -80,6 +89,7 @@ def load_selector(path, device):
     model = Selector(Geometry(**rec["geometry"])).to(device)
     model.load_state_dict(payload["weights"])
     return model.eval(), rec
+
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
@@ -93,6 +103,7 @@ def main():
     a = p.parse_args()
     torch.set_num_threads(2)
     train(Mini(a.data), a.out, a.device, a.epochs, a.per_scene, a.queries, a.seed)
+
 
 if __name__ == "__main__":
     main()

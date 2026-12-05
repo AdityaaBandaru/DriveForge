@@ -12,6 +12,7 @@ import subprocess
 import numpy as np
 import pandas as pd
 
+from .config import sampler_configs
 from .contracts import CLASSES, VAL, budget, ranked_indices, read_json, select_rows, write_json
 from .data import box_labels, in_annotation_box, pose
 from .hybrid import band_quotas, hybrid_select
@@ -20,19 +21,9 @@ from .sampling import SamplerConfig, keyframe_mask, select_points
 
 FOCUS = ("car", "pedestrian")
 BANDS = ("0-20m", "20-40m", "40m+")
-SEEDS = (42, 43, 44, 45, 46)
+SEEDS = (42, 43, 44, 45, 46)   # pilot frames; the expanded set used 42-44
 
-SINGLE_COMPONENT = (
-    SamplerConfig("uniform"),
-    SamplerConfig("keyframe_first", keyframe_first=True),
-    SamplerConfig("time_l2", time_decay=2.0),
-    SamplerConfig("time_l5", time_decay=5.0),
-    SamplerConfig("time_l10", time_decay=10.0),
-    SamplerConfig("voxel_0.5m", voxel_m=0.5),
-    SamplerConfig("voxel_1m", voxel_m=1.0),
-    SamplerConfig("voxel_2m", voxel_m=2.0),
-    SamplerConfig("distance", distance_bands=True),
-)
+SINGLE_COMPONENT = sampler_configs("single_component")
 
 
 def method_key(config_name, seed):
@@ -253,3 +244,22 @@ def paired_recall_gain(frame_rows, method, reference="uniform", draws=10000, see
     return dict(method=method, frames=len(gt), recall_gain=diff_tp.sum() / gt.sum(),
                 ci_low=np.quantile(boot, 0.025), ci_high=np.quantile(boot, 0.975),
                 frames_better=int((diff_tp > 0).sum()), frames_worse=int((diff_tp < 0).sum()))
+
+
+def paired_precision_change(frame_rows, method, reference="uniform", draws=10000, seed=0):
+    """Pooled precision difference with the same frame bootstrap as paired_recall_gain.
+
+    Returns (difference, ci_low, ci_high).
+    """
+    per_frame = (frame_rows[frame_rows.config.isin([method, reference])]
+                 .groupby(["config", "token"])[["tp", "fp"]].mean())
+    a, b = per_frame.loc[method], per_frame.loc[reference]
+    sample = np.random.default_rng(seed).integers(0, len(a), size=(draws, len(a)))
+
+    def pooled(f, idx):
+        tp, fp = f.tp.to_numpy()[idx], f.fp.to_numpy()[idx]
+        return tp.sum(-1) / (tp + fp).sum(-1)
+
+    everything = np.arange(len(a))
+    boot = pooled(a, sample) - pooled(b, sample)
+    return (pooled(a, everything) - pooled(b, everything), *np.quantile(boot, [0.025, 0.975]))

@@ -21,8 +21,8 @@ def save_csv(path, rows):
 
 def tally(items):
     tp, fp, fn = (sum(x[key] for x in items) for key in ("tp", "fp", "fn"))
-    return dict(gt=tp+fn, tp=tp, fp=fp, fn=fn, precision=tp/(tp+fp) if tp+fp else None,
-                recall=tp/(tp+fn) if tp+fn else None)
+    return dict(gt=tp + fn, tp=tp, fp=fp, fn=fn, precision=tp / (tp + fp) if tp + fp else None,
+                recall=tp / (tp + fn) if tp + fn else None)
 
 
 def score_run(out):

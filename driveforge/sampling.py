@@ -23,6 +23,10 @@ reorder that ranking and can be switched on independently:
 
 With every component off, the selector is exactly the project's seeded uniform
 random baseline.
+
+This is the reference implementation that produced every saved selection.
+fast_sampling.py returns the same rows faster for the configurations used by
+the default pipeline (see config.DEFAULT_CONFIG).
 """
 from dataclasses import dataclass
 
@@ -54,12 +58,14 @@ class SamplerConfig:
 
 
 def keyframe_mask(points):
+    """Rows of the current (keyframe) sweep."""
     # The loader writes time_lag = (t_keyframe - t_sweep) / 1e6 and requires strictly
     # older sweeps, so the current sweep is exactly the rows with zero lag.
     return points[:, 4] == 0
 
 
 def random_keys(rng, weights):
+    """Efraimidis-Spirakis keys log(u) / w; the k largest are a weighted sample without replacement."""
     u = rng.random(len(weights))
     return np.log(u) / weights
 
@@ -80,10 +86,15 @@ def voxel_representatives(xyz, keys, voxel_m, origin=(0.0, 0.0, 0.0), preferred=
 
 
 def in_box(xyz, lo, hi):
+    # Strict inequalities and float32 bounds, like mmdet3d's PointsRangeFilter.
     return ((xyz > np.float32(lo)) & (xyz < np.float32(hi))).all(axis=1)
 
 
 def select_points(points, config, seed, priority=None):
+    """Sorted row indices of the budget(N) points kept by config with this seed.
+
+    priority is the ground-truth row mask and is accepted only by the oracle.
+    """
     check_cloud(points)
     if (priority is not None) != config.oracle:
         raise ValueError("Only the oracle configuration takes a ground-truth mask, and it requires one")

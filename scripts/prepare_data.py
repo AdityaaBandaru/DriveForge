@@ -9,6 +9,7 @@ from urllib.request import urlopen
 
 URL = "https://www.nuscenes.org/data/v1.0-mini.tgz"
 
+
 def extract(archive, target):
     target = Path(target)
     target.mkdir(parents=True, exist_ok=True)
@@ -25,11 +26,12 @@ def extract(archive, target):
             with tar.extractfile(member) as src, tempfile.NamedTemporaryFile(dir=dest.parent, delete=False) as tmp:
                 shutil.copyfileobj(src, tmp)
             os.replace(tmp.name, dest)
-    for name in ("maps","v1.0-mini","samples/LIDAR_TOP","sweeps/LIDAR_TOP"):
+    for name in ("maps", "v1.0-mini", "samples/LIDAR_TOP", "sweeps/LIDAR_TOP"):
         if not (target / name).is_dir() or not any((target / name).iterdir()):
             raise ValueError("Incomplete mini archive: " + name)
-    if not (target/"v1.0-mini/sample_annotation.json").is_file():
+    if not (target / "v1.0-mini/sample_annotation.json").is_file():
         raise ValueError("Missing mini annotation table")
+
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
@@ -43,7 +45,7 @@ def main():
         # Check the payload early. Expired links can return HTML with HTTP 200.
         a.data.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=a.data.parent) as cache:
-            archive = Path(cache)/"mini.tgz"
+            archive = Path(cache) / "mini.tgz"
             try:
                 with urlopen(a.url, timeout=120) as src, archive.open("wb") as dst:
                     first = src.read(2)
@@ -56,6 +58,7 @@ def main():
                 raise RuntimeError("Mini download/extraction failed. Set ARCHIVE to your v1.0-mini.tar or .tgz, "
                                    "or use a current signed URL from the nuScenes download page.") from exc
     print("LiDAR, metadata and maps at", a.data.resolve())
+
 
 if __name__ == "__main__":
     main()

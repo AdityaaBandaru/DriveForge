@@ -75,7 +75,8 @@ def main():
                 checks.append(dict(token=token, method=method, **compare(detector, frame, cloud[picks[method]], grid)))
     write_json(args.out / "detector_preprocessing.json",
                dict(settings=settings, replica_grid=vars(grid), checks=checks))
-    print(f"{sum(c['same_creation_order'] and c['same_counts'] for c in checks)}/{len(checks)} inputs match the replica")
+    matching = sum(c["same_creation_order"] and c["same_counts"] for c in checks)
+    print(f"{matching}/{len(checks)} inputs match the replica")
 
 
 if __name__ == "__main__":

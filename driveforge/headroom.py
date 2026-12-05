@@ -14,34 +14,20 @@ from dataclasses import replace
 import numpy as np
 import pandas as pd
 
+from .config import sampler_configs
 from .contracts import read_json
 from .evaluation import RANGE_BANDS, THRESHOLDS, ap_table, frame_tables, range_band
 from .metrics import global_predictions
-from .sampling import SamplerConfig
 from .study import FOCUS, split_key
 from .voxels import DETECTOR, hard_voxelize, voxel_centers
 
 # nuScenes-mini scenes by the official detection split the checkpoint was trained on
-# (checked against nuscenes.utils.splits in the notebook).
+# (checked against nuscenes.utils.splits in the notebook). Only HELD_OUT is unseen by CenterPoint.
 DETECTOR_TRAIN = ("scene-0061", "scene-0655", "scene-0757", "scene-1077", "scene-1094", "scene-1100")
 HELD_OUT = ("scene-0103", "scene-0553", "scene-0796", "scene-0916")
-REFERENCE_SCENES = ("scene-0103", "scene-0916")
 SEEDS = (42, 43, 44)
 
-DET_ORIGIN = DETECTOR.range[:3]
-T_V = SamplerConfig("T+V 0.5m", keyframe_first=True, voxel_m=0.5)
-CONFIGS = (
-    SamplerConfig("uniform"),
-    T_V,
-    SamplerConfig("T+V 0.25m", keyframe_first=True, voxel_m=0.25, voxel_origin=DET_ORIGIN),
-    SamplerConfig("T+V 0.15m", keyframe_first=True, voxel_m=0.15, voxel_origin=DET_ORIGIN),
-    SamplerConfig("T+V detector grid", keyframe_first=True, voxel_m=DETECTOR.voxel, voxel_origin=DET_ORIGIN),
-    SamplerConfig("detector-voxel coverage", keyframe_first=True, voxel_m=DETECTOR.voxel,
-                  voxel_origin=DET_ORIGIN, coverage_first=True, keyframe_reps=True,
-                  detector_range=DETECTOR.range),
-    SamplerConfig("recent sweeps", recent_sweeps=True),
-    SamplerConfig("oracle GT+1m", keyframe_first=True, voxel_m=0.5, oracle=True),
-)
+CONFIGS = sampler_configs("headroom")
 
 
 def ego_xy(meta):
