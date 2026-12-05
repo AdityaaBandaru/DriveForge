@@ -74,4 +74,23 @@ field and type by type, the literal definition from the bundle.
 
 ## 5. Real nuScenes-mini frames
 
-Pending.
+Run on 2026-12-05 in Colab on a CPU runtime (no GPU), from a fresh clone of
+commit `1d6b290`, with nuScenes-mini downloaded into the runtime:
+
+    python scripts/verify_selection.py --data /content/driveforge-work/nuscenes --out /content/driveforge-work/selection-check
+
+Output:
+
+    reference_matches_saved    81
+    fast_cpu_matches_saved     81
+    torch_cpu_matches_saved    81
+    points_match_saved         81
+    All 81 frames match the saved indices (74fbd7aa59668b49)
+
+The merged ten-sweep clouds have the saved point counts, and the reference
+NumPy selector, the fast NumPy selector and the PyTorch selector on CPU all
+reproduce the index checksums in `reference/tv025_baseline.json` for all 81
+official mini_val frames. Those checksums come from the run behind the
+official 0.475 mAP / 0.526 NDS and match the CUDA selector's indices recorded
+in `results/stage12_latency/latency_frames.json`. The CUDA path was not rerun
+here, to avoid spending GPU compute.
