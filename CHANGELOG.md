@@ -42,8 +42,9 @@ definition or saved result changed. `docs/verification.md` has the evidence.
   `CenterPoint.__init__`) besides the split of `detector_audit.main`'s print.
 
 ### Tests
-* 458 tests before the cleanup (plus 1 skipped without nuscenes-devkit);
-  471 now, none removed or weakened.
+* 459 tests before the cleanup (458 passed and 1 skipped where
+  nuscenes-devkit is missing, as on Colab's Python); 471 now (470 and 1
+  skipped without the devkit). None was removed or weakened.
 * New `tests/test_config.py` (configurations, protocols, default selector) and
   `tests/test_results.py` (checksums of every saved result file; stage 6 pilot
   re-scored from saved predictions; stage 10 recall and gain from saved
