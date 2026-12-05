@@ -1,0 +1,822 @@
+{
+  "0bb62a68055249e381b039bf54b0ccf8": {
+    "scene": "scene-0916",
+    "sweeps": [
+      {
+        "token": "9ab5069c183c492b82b0ab30133080c1",
+        "filename": "samples/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984234047134.pcd.bin",
+        "time_lag_s": 0.0,
+        "sha256": "6dfbac6156f445533588b3a5cf2026b95b4966ae95e2e42a44cac412722912db"
+      },
+      {
+        "token": "ad8971741fe34592b82d51c0acc98510",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984233997363.pcd.bin",
+        "time_lag_s": 0.04977099969983101,
+        "sha256": "2bd40f0b6ff90729655984cc3675318877816b72061a867558bc2fa41d1a09f8"
+      },
+      {
+        "token": "74685d08e44d4210b755e7a29e614162",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984233947025.pcd.bin",
+        "time_lag_s": 0.10010900348424911,
+        "sha256": "3f74cf0f2e49a770686ae287030837a73bcb62cb8d946a0d8e15060527144a94"
+      },
+      {
+        "token": "4d0a8b320e8a4ed2a6d256dd237b4f02",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984233897259.pcd.bin",
+        "time_lag_s": 0.1498750001192093,
+        "sha256": "eb9398a0b3329a1f9a4077db120d206beaedc7e7453f8d54959b8b7b896cae56"
+      },
+      {
+        "token": "6ad35879a5aa4147a34525362f8a177e",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984233847575.pcd.bin",
+        "time_lag_s": 0.19955900311470032,
+        "sha256": "8e26d47507c9cb4e4cfb2df23779143494861b5ef4aea88bd350f069c0f3d3a4"
+      },
+      {
+        "token": "f35fb72728ca4eee99c483454b658450",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984233797177.pcd.bin",
+        "time_lag_s": 0.24995699524879456,
+        "sha256": "1c4da4d36fdada92b16760a85c0b6ad3369748d1a0d89b3c1cedbc6879b59d3d"
+      },
+      {
+        "token": "7e75af1b10f64825921315b88f29e080",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984233747431.pcd.bin",
+        "time_lag_s": 0.2997030019760132,
+        "sha256": "9c8bdf5b4416fad903b9fdc2ada141e8ef262c82863ccae8a2175a5653719f76"
+      },
+      {
+        "token": "cb347e9fdfee44debab4006b8cd607ed",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984233697134.pcd.bin",
+        "time_lag_s": 0.3499999940395355,
+        "sha256": "a1e27feef74136f8f873aa7561793259fc95e1887f887c2cf404f9047a9ef7a2"
+      },
+      {
+        "token": "571e95d48e494e5c8fed0afcd2be3d07",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984233647319.pcd.bin",
+        "time_lag_s": 0.39981499314308167,
+        "sha256": "748639609e62b5989e3cfcb6d54bac8e515f1b0c348310255240ed45ed340f66"
+      },
+      {
+        "token": "4c39ef6737ce4fdaa7217aecc109ede3",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984233597010.pcd.bin",
+        "time_lag_s": 0.45012399554252625,
+        "sha256": "84ebec9c09af7ac39ad0ae379586570b628d8bec8829624d56f40e3994299abd"
+      }
+    ],
+    "classes": [
+      "car",
+      "truck",
+      "construction_vehicle",
+      "bus",
+      "trailer",
+      "barrier",
+      "motorcycle",
+      "bicycle",
+      "pedestrian",
+      "traffic_cone"
+    ],
+    "checkpoint_sha256": "04cb3a3b959ddaf00edbfc1b7cebde2b16c7821358d6b8ef6ca59d144d19d268",
+    "repository_commit": "fe25f7a51d36e3702f961e198894580d83c4387b",
+    "features": [
+      "x",
+      "y",
+      "z",
+      "intensity",
+      "time_lag_s"
+    ],
+    "box_fields": [
+      "x",
+      "y",
+      "z_bottom",
+      "dx",
+      "dy",
+      "dz",
+      "yaw",
+      "vx",
+      "vy"
+    ],
+    "results": [
+      {
+        "scene": "scene-0916",
+        "sample_token": "0bb62a68055249e381b039bf54b0ccf8",
+        "retention": 1.0,
+        "seed": 42,
+        "input_points": 286052,
+        "retained_points": 286052,
+        "model_input_points": 261211,
+        "detections": 58,
+        "total_predictions": 167,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.3967949899999894
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "0bb62a68055249e381b039bf54b0ccf8",
+        "retention": 0.75,
+        "seed": 42,
+        "input_points": 286052,
+        "retained_points": 214539,
+        "model_input_points": 195899,
+        "detections": 55,
+        "total_predictions": 175,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.3156005520002054
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "0bb62a68055249e381b039bf54b0ccf8",
+        "retention": 0.5,
+        "seed": 42,
+        "input_points": 286052,
+        "retained_points": 143026,
+        "model_input_points": 130536,
+        "detections": 48,
+        "total_predictions": 163,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.23896823599989148
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "0bb62a68055249e381b039bf54b0ccf8",
+        "retention": 0.25,
+        "seed": 42,
+        "input_points": 286052,
+        "retained_points": 71513,
+        "model_input_points": 65245,
+        "detections": 47,
+        "total_predictions": 162,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.1791490479999993
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "0bb62a68055249e381b039bf54b0ccf8",
+        "retention": 0.1,
+        "seed": 42,
+        "input_points": 286052,
+        "retained_points": 28605,
+        "model_input_points": 26114,
+        "detections": 26,
+        "total_predictions": 121,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.14055713499988087
+      }
+    ]
+  },
+  "3950bd41f74548429c0f7700ff3d8269": {
+    "scene": "scene-0103",
+    "sweeps": [
+      {
+        "token": "53121f39e1a0434d8431777a05de3eec",
+        "filename": "samples/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151604048025.pcd.bin",
+        "time_lag_s": 0.0,
+        "sha256": "fd6e18edeb159ea862737d1f4e76ffadf29689d752c313a39a2f0b798103f55a"
+      },
+      {
+        "token": "9d64a4b6538e42d7b7f6a7273a631638",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151603997687.pcd.bin",
+        "time_lag_s": 0.05033800005912781,
+        "sha256": "38cbafdaafb401193c75e9aded973b3a4bdc6ea6488bada81ad0bee051897cb0"
+      },
+      {
+        "token": "d975e00363cc46a19e20f4c6f8b792b0",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151603947935.pcd.bin",
+        "time_lag_s": 0.10008999705314636,
+        "sha256": "93756cc45e10c5a5ae36c3399c869854dbb5d2994b80f6be1ee7badb0c71c40a"
+      },
+      {
+        "token": "6d0c438ad93846dca2e656ad69f8b98d",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151603898164.pcd.bin",
+        "time_lag_s": 0.14986099302768707,
+        "sha256": "ee1d49b8038a223866bf2a2d11c4f5efe8589d107cf6f25aa27b8858bb324b4e"
+      },
+      {
+        "token": "2abaed501018421fb4e6adc52b99db12",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151603847842.pcd.bin",
+        "time_lag_s": 0.20018300414085388,
+        "sha256": "1fdca0f841de9119504fa310d56ecb0007156af1070201d25bc32e2b8c7dfa38"
+      },
+      {
+        "token": "62855e973ef2419f85bc546362a1bcb3",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151603798066.pcd.bin",
+        "time_lag_s": 0.24995900690555573,
+        "sha256": "9495a23fdb618389e20a2df1405413498687666ea15d3467b6ce1a36f305e7ee"
+      },
+      {
+        "token": "36e1b160f0174286a78941ad560b4bb8",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151603747767.pcd.bin",
+        "time_lag_s": 0.30025801062583923,
+        "sha256": "c8fe5892b9ccf914f5077a522ee5caf06705aa98cf62639afe0719ab9720d03c"
+      },
+      {
+        "token": "e0c01c67fc1342d8bc223df7391d032e",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151603698009.pcd.bin",
+        "time_lag_s": 0.3500159978866577,
+        "sha256": "e94b6d1733330d56b7ea5e13d3218730406d6c4084feef5417863b91d9ec5384"
+      },
+      {
+        "token": "385241a680ae4a3f954b58a5d2c32462",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151603647672.pcd.bin",
+        "time_lag_s": 0.40035301446914673,
+        "sha256": "aff6137fc31b10992d1e9ecb9ddceba43af6ef1f82accc9b63caf8808c7cb82d"
+      },
+      {
+        "token": "53c30444ce0d4217b0d465c0a16ffbb9",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151603597909.pcd.bin",
+        "time_lag_s": 0.45011600852012634,
+        "sha256": "f798e763490939b7ad6936b7bce9214c1bdb8a2bbba2f77f13cc4ab57187d90e"
+      }
+    ],
+    "classes": [
+      "car",
+      "truck",
+      "construction_vehicle",
+      "bus",
+      "trailer",
+      "barrier",
+      "motorcycle",
+      "bicycle",
+      "pedestrian",
+      "traffic_cone"
+    ],
+    "checkpoint_sha256": "04cb3a3b959ddaf00edbfc1b7cebde2b16c7821358d6b8ef6ca59d144d19d268",
+    "repository_commit": "fe25f7a51d36e3702f961e198894580d83c4387b",
+    "features": [
+      "x",
+      "y",
+      "z",
+      "intensity",
+      "time_lag_s"
+    ],
+    "box_fields": [
+      "x",
+      "y",
+      "z_bottom",
+      "dx",
+      "dy",
+      "dz",
+      "yaw",
+      "vx",
+      "vy"
+    ],
+    "results": [
+      {
+        "scene": "scene-0103",
+        "sample_token": "3950bd41f74548429c0f7700ff3d8269",
+        "retention": 1.0,
+        "seed": 42,
+        "input_points": 219704,
+        "retained_points": 219704,
+        "model_input_points": 208595,
+        "detections": 52,
+        "total_predictions": 148,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.3167748920000122
+      },
+      {
+        "scene": "scene-0103",
+        "sample_token": "3950bd41f74548429c0f7700ff3d8269",
+        "retention": 0.75,
+        "seed": 42,
+        "input_points": 219704,
+        "retained_points": 164778,
+        "model_input_points": 156460,
+        "detections": 49,
+        "total_predictions": 145,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.2920558120001715
+      },
+      {
+        "scene": "scene-0103",
+        "sample_token": "3950bd41f74548429c0f7700ff3d8269",
+        "retention": 0.5,
+        "seed": 42,
+        "input_points": 219704,
+        "retained_points": 109852,
+        "model_input_points": 104381,
+        "detections": 49,
+        "total_predictions": 142,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.2672034560000611
+      },
+      {
+        "scene": "scene-0103",
+        "sample_token": "3950bd41f74548429c0f7700ff3d8269",
+        "retention": 0.25,
+        "seed": 42,
+        "input_points": 219704,
+        "retained_points": 54926,
+        "model_input_points": 52187,
+        "detections": 39,
+        "total_predictions": 148,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.15767476700011684
+      },
+      {
+        "scene": "scene-0103",
+        "sample_token": "3950bd41f74548429c0f7700ff3d8269",
+        "retention": 0.1,
+        "seed": 42,
+        "input_points": 219704,
+        "retained_points": 21970,
+        "model_input_points": 20872,
+        "detections": 17,
+        "total_predictions": 134,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.13388307900004293
+      }
+    ]
+  },
+  "5b03af7a953245b5a3b23191ed4da62a": {
+    "scene": "scene-0103",
+    "sweeps": [
+      {
+        "token": "882819f68f5e4be698694e673c71c6ab",
+        "filename": "samples/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151613398020.pcd.bin",
+        "time_lag_s": 0.0,
+        "sha256": "fc9baf6a909421901d1358dd59f913ee188109d22e3accc2a9c68184eb584fdb"
+      },
+      {
+        "token": "973c97c49f474800973caa1b0c025bd7",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151613348264.pcd.bin",
+        "time_lag_s": 0.0497560016810894,
+        "sha256": "8a253578643afdb1590ad55c4edd82792e484c8bfdf7f1496500797dcefceb03"
+      },
+      {
+        "token": "a9ffc31337164f229efe2e99edcc6dfe",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151613297940.pcd.bin",
+        "time_lag_s": 0.10007999837398529,
+        "sha256": "dada5c8e140fe99bf8597326faf712c3d3db0ca455818329df11372c9f7258e7"
+      },
+      {
+        "token": "5072acebc80a4b46ab9197593ee28895",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151613248175.pcd.bin",
+        "time_lag_s": 0.14984500408172607,
+        "sha256": "c95df2dfdea8987eaaff831656b50aefc93b9eabf5d89322757d58179731b372"
+      },
+      {
+        "token": "10b6b7937dba4dbaa2d4a238f39261fa",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151613197864.pcd.bin",
+        "time_lag_s": 0.20015600323677063,
+        "sha256": "21fd3e614fbe3d833adcfa17734588069417fe862c644a7b450e317bfa0fb5b5"
+      },
+      {
+        "token": "e26fd7cdd60b49c19b64caec631c375c",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151613148098.pcd.bin",
+        "time_lag_s": 0.2499220073223114,
+        "sha256": "f5245e93edf7eecfefc258cb8debc05de637dcc300908e25c5d05407652e4142"
+      },
+      {
+        "token": "14ad140d3ade4dcda9cca9238e468526",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151613097878.pcd.bin",
+        "time_lag_s": 0.30014199018478394,
+        "sha256": "03e01c6295168c5a1435f5b99bdb167f0bd46de2351622b228455134a1222485"
+      },
+      {
+        "token": "629529c491464c8a8689efa508951d07",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151613048002.pcd.bin",
+        "time_lag_s": 0.3500179946422577,
+        "sha256": "e1681934aa2db85a38fbba55fe4061554bef55fdbf8f06f530eebf2489fae8d1"
+      },
+      {
+        "token": "4c0da0fd8fdc4cb2a8cdd7ead03f0d15",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151612997677.pcd.bin",
+        "time_lag_s": 0.40034300088882446,
+        "sha256": "80f71cf7c526f8b06512eb1cd066648c033fdbb7ee80803532a6bf09900f51d2"
+      },
+      {
+        "token": "b8ed2ef924ab45ea940f34976c0e45a9",
+        "filename": "sweeps/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151612947916.pcd.bin",
+        "time_lag_s": 0.4501039981842041,
+        "sha256": "f622f5a9f3c371e3b9aca8ad3b6b441d18fdd598aa367c692b9011cf23a1bb0b"
+      }
+    ],
+    "classes": [
+      "car",
+      "truck",
+      "construction_vehicle",
+      "bus",
+      "trailer",
+      "barrier",
+      "motorcycle",
+      "bicycle",
+      "pedestrian",
+      "traffic_cone"
+    ],
+    "checkpoint_sha256": "04cb3a3b959ddaf00edbfc1b7cebde2b16c7821358d6b8ef6ca59d144d19d268",
+    "repository_commit": "fe25f7a51d36e3702f961e198894580d83c4387b",
+    "features": [
+      "x",
+      "y",
+      "z",
+      "intensity",
+      "time_lag_s"
+    ],
+    "box_fields": [
+      "x",
+      "y",
+      "z_bottom",
+      "dx",
+      "dy",
+      "dz",
+      "yaw",
+      "vx",
+      "vy"
+    ],
+    "results": [
+      {
+        "scene": "scene-0103",
+        "sample_token": "5b03af7a953245b5a3b23191ed4da62a",
+        "retention": 1.0,
+        "seed": 42,
+        "input_points": 279031,
+        "retained_points": 279031,
+        "model_input_points": 263768,
+        "detections": 50,
+        "total_predictions": 172,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.3680614939999032
+      },
+      {
+        "scene": "scene-0103",
+        "sample_token": "5b03af7a953245b5a3b23191ed4da62a",
+        "retention": 0.75,
+        "seed": 42,
+        "input_points": 279031,
+        "retained_points": 209273,
+        "model_input_points": 197870,
+        "detections": 46,
+        "total_predictions": 174,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.2857625949998237
+      },
+      {
+        "scene": "scene-0103",
+        "sample_token": "5b03af7a953245b5a3b23191ed4da62a",
+        "retention": 0.5,
+        "seed": 42,
+        "input_points": 279031,
+        "retained_points": 139516,
+        "model_input_points": 131897,
+        "detections": 50,
+        "total_predictions": 169,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.21885597999994388
+      },
+      {
+        "scene": "scene-0103",
+        "sample_token": "5b03af7a953245b5a3b23191ed4da62a",
+        "retention": 0.25,
+        "seed": 42,
+        "input_points": 279031,
+        "retained_points": 69758,
+        "model_input_points": 65960,
+        "detections": 43,
+        "total_predictions": 164,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.16651399500005937
+      },
+      {
+        "scene": "scene-0103",
+        "sample_token": "5b03af7a953245b5a3b23191ed4da62a",
+        "retention": 0.1,
+        "seed": 42,
+        "input_points": 279031,
+        "retained_points": 27903,
+        "model_input_points": 26374,
+        "detections": 31,
+        "total_predictions": 157,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.13426040999979705
+      }
+    ]
+  },
+  "6ff9723a60bf4e14b328b3b19f04dc32": {
+    "scene": "scene-0916",
+    "sweeps": [
+      {
+        "token": "60448167db014ef49dcfb65d89d69b3f",
+        "filename": "samples/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984243446332.pcd.bin",
+        "time_lag_s": 0.0,
+        "sha256": "e75fc7d95d0970878079476fb1b3a9742fddc2c97fd25d8996bdaf2ea7a891ff"
+      },
+      {
+        "token": "a689eb61abec48efaa5c30fde7405e5c",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984243396567.pcd.bin",
+        "time_lag_s": 0.04976499825716019,
+        "sha256": "d5672d1965f53293ffecbedfcc4e01764f85b8105938600290e0cdc2c2e8ac50"
+      },
+      {
+        "token": "ec707d45d75b44afbbdaebefde1c09fd",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984243346804.pcd.bin",
+        "time_lag_s": 0.0995279997587204,
+        "sha256": "b509bd695b764ba330862cc84bbf44e6b9876bfc84d6edade9f71ea2ff0c1232"
+      },
+      {
+        "token": "29baf6da317a4b76976b236a7e647e5f",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984243296540.pcd.bin",
+        "time_lag_s": 0.14979200065135956,
+        "sha256": "799580316655e9062f19afbcece833425cba07832ddb0b2f88cbf889751e3ba0"
+      },
+      {
+        "token": "b4c6c5f1c7184c71a1c1cdd3083a9885",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984243246731.pcd.bin",
+        "time_lag_s": 0.19960099458694458,
+        "sha256": "0db7819b3740568d86d94bfc4513ee9240f1c1e3e251646689a0267c3c855656"
+      },
+      {
+        "token": "dad986afef4b497ab1c5eb1148c9d9fb",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984243196965.pcd.bin",
+        "time_lag_s": 0.24936699867248535,
+        "sha256": "fa0328dfd633c7981800054317628b7b15da19fc05419bac71bd7c79ec626df1"
+      },
+      {
+        "token": "3af710c99af44517aa8510dd8b5fa1c7",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984243147181.pcd.bin",
+        "time_lag_s": 0.2991510033607483,
+        "sha256": "ef0e8c82a24ec6f65a7a6c7eb96318d1389e38f560ba922063fb9e01220fe95a"
+      },
+      {
+        "token": "0e1063e512cf460ab169a7ed8f5f9fce",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984243096870.pcd.bin",
+        "time_lag_s": 0.34946200251579285,
+        "sha256": "3e9941c2d24de4404d78441b9838dcd3fbdfeede86eef1ae5b461680b0a9acca"
+      },
+      {
+        "token": "ed62843dd0a8433080db4a0c69e195bc",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984243047092.pcd.bin",
+        "time_lag_s": 0.39923998713493347,
+        "sha256": "415c964d34329efa9fe5669618499ae95b54e3682e6c7740bac3789e0dc69b39"
+      },
+      {
+        "token": "3d271a94e08b4934a271a97cdca7374e",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984242997349.pcd.bin",
+        "time_lag_s": 0.44898301362991333,
+        "sha256": "aec8ecc371a694af180c01e18e0f67a302b5c7fd44582f033c75fc71108b0c0e"
+      }
+    ],
+    "classes": [
+      "car",
+      "truck",
+      "construction_vehicle",
+      "bus",
+      "trailer",
+      "barrier",
+      "motorcycle",
+      "bicycle",
+      "pedestrian",
+      "traffic_cone"
+    ],
+    "checkpoint_sha256": "04cb3a3b959ddaf00edbfc1b7cebde2b16c7821358d6b8ef6ca59d144d19d268",
+    "repository_commit": "fe25f7a51d36e3702f961e198894580d83c4387b",
+    "features": [
+      "x",
+      "y",
+      "z",
+      "intensity",
+      "time_lag_s"
+    ],
+    "box_fields": [
+      "x",
+      "y",
+      "z_bottom",
+      "dx",
+      "dy",
+      "dz",
+      "yaw",
+      "vx",
+      "vy"
+    ],
+    "results": [
+      {
+        "scene": "scene-0916",
+        "sample_token": "6ff9723a60bf4e14b328b3b19f04dc32",
+        "retention": 1.0,
+        "seed": 42,
+        "input_points": 258695,
+        "retained_points": 258695,
+        "model_input_points": 226930,
+        "detections": 53,
+        "total_predictions": 168,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.3545882580001489
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "6ff9723a60bf4e14b328b3b19f04dc32",
+        "retention": 0.75,
+        "seed": 42,
+        "input_points": 258695,
+        "retained_points": 194021,
+        "model_input_points": 170244,
+        "detections": 55,
+        "total_predictions": 174,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.2834143459999723
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "6ff9723a60bf4e14b328b3b19f04dc32",
+        "retention": 0.5,
+        "seed": 42,
+        "input_points": 258695,
+        "retained_points": 129348,
+        "model_input_points": 113605,
+        "detections": 54,
+        "total_predictions": 186,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.22244822099992234
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "6ff9723a60bf4e14b328b3b19f04dc32",
+        "retention": 0.25,
+        "seed": 42,
+        "input_points": 258695,
+        "retained_points": 64674,
+        "model_input_points": 56716,
+        "detections": 46,
+        "total_predictions": 165,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.17175515600001745
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "6ff9723a60bf4e14b328b3b19f04dc32",
+        "retention": 0.1,
+        "seed": 42,
+        "input_points": 258695,
+        "retained_points": 25870,
+        "model_input_points": 22617,
+        "detections": 34,
+        "total_predictions": 152,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.13716172400017967
+      }
+    ]
+  },
+  "b4ff30109dd14c89b24789dc5713cf8c": {
+    "scene": "scene-0916",
+    "sweeps": [
+      {
+        "token": "76c090ac27774e66a592f40998d5537c",
+        "filename": "samples/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984253447765.pcd.bin",
+        "time_lag_s": 0.0,
+        "sha256": "bed5ab2009e4196b3dea0fbcb07173329ba095ed46af225730224ced427dd579"
+      },
+      {
+        "token": "2c2389e5f1e147559654c9a47fe216cd",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984253397427.pcd.bin",
+        "time_lag_s": 0.05033800005912781,
+        "sha256": "572e5522f7c07e9efadf3d47d41499b691ceb617d5cd3270c67f1430dae27342"
+      },
+      {
+        "token": "f752ce695576436fba42b3c46a078882",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984253347659.pcd.bin",
+        "time_lag_s": 0.10010600090026855,
+        "sha256": "213f152207278bd30883f1bd5f7160df490ffd33388c8c3880c1d13368fb95bf"
+      },
+      {
+        "token": "5c6526639c184b47b8d8804e835bf176",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984253297344.pcd.bin",
+        "time_lag_s": 0.15042099356651306,
+        "sha256": "5139087a5386b66ac02a93105bdfe4b0497621bfe7be35b14c61d81d830e91d5"
+      },
+      {
+        "token": "510c9c8a64904c68acc8884a25f406ff",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984253247586.pcd.bin",
+        "time_lag_s": 0.20017899572849274,
+        "sha256": "7dd329628c2dc7703f0689cea06c0dcbadd7774ffc8e30a0de56c8597312cdb0"
+      },
+      {
+        "token": "bc26d09ee585414e9b9fa15f7ae41e56",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984253197809.pcd.bin",
+        "time_lag_s": 0.24995599687099457,
+        "sha256": "45607e89817ae9f6aa00d38f2d6b43ac4fa90e254264cde7bdb21ba70a1477ce"
+      },
+      {
+        "token": "93f327209b2a4d79806ff2ecf67644d9",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984253147485.pcd.bin",
+        "time_lag_s": 0.30028000473976135,
+        "sha256": "12e9a881f99173ba54b486ec913f1794248b05c2e4c67dcf4df149a68b087d27"
+      },
+      {
+        "token": "e0b4aa8be7554d018cd839528243e52e",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984253097752.pcd.bin",
+        "time_lag_s": 0.35001298785209656,
+        "sha256": "c61c977ef6505144afa48e4e96ee2a2045347fbf7630bf03f4f826f796a6d9c5"
+      },
+      {
+        "token": "2c784b02889b49f482134176f7231835",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984253047427.pcd.bin",
+        "time_lag_s": 0.40033799409866333,
+        "sha256": "c34209836985b6325d92fc0d2855865afb3c19be0bd220d93c4ded6b855f3a11"
+      },
+      {
+        "token": "9f0b0587219d43dcb5fb07931cad2e8c",
+        "filename": "sweeps/LIDAR_TOP/n015-2018-10-08-15-36-50+0800__LIDAR_TOP__1538984252997654.pcd.bin",
+        "time_lag_s": 0.4501110017299652,
+        "sha256": "9ad823964317a54b22578d834ff097873293bb37896757c16d9f163acac42b94"
+      }
+    ],
+    "classes": [
+      "car",
+      "truck",
+      "construction_vehicle",
+      "bus",
+      "trailer",
+      "barrier",
+      "motorcycle",
+      "bicycle",
+      "pedestrian",
+      "traffic_cone"
+    ],
+    "checkpoint_sha256": "04cb3a3b959ddaf00edbfc1b7cebde2b16c7821358d6b8ef6ca59d144d19d268",
+    "repository_commit": "fe25f7a51d36e3702f961e198894580d83c4387b",
+    "features": [
+      "x",
+      "y",
+      "z",
+      "intensity",
+      "time_lag_s"
+    ],
+    "box_fields": [
+      "x",
+      "y",
+      "z_bottom",
+      "dx",
+      "dy",
+      "dz",
+      "yaw",
+      "vx",
+      "vy"
+    ],
+    "results": [
+      {
+        "scene": "scene-0916",
+        "sample_token": "b4ff30109dd14c89b24789dc5713cf8c",
+        "retention": 1.0,
+        "seed": 42,
+        "input_points": 271622,
+        "retained_points": 271622,
+        "model_input_points": 235522,
+        "detections": 40,
+        "total_predictions": 146,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.3691245190000245
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "b4ff30109dd14c89b24789dc5713cf8c",
+        "retention": 0.75,
+        "seed": 42,
+        "input_points": 271622,
+        "retained_points": 203716,
+        "model_input_points": 176656,
+        "detections": 38,
+        "total_predictions": 145,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.2969134490001579
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "b4ff30109dd14c89b24789dc5713cf8c",
+        "retention": 0.5,
+        "seed": 42,
+        "input_points": 271622,
+        "retained_points": 135811,
+        "model_input_points": 117851,
+        "detections": 37,
+        "total_predictions": 136,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.23085859699995126
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "b4ff30109dd14c89b24789dc5713cf8c",
+        "retention": 0.25,
+        "seed": 42,
+        "input_points": 271622,
+        "retained_points": 67906,
+        "model_input_points": 58943,
+        "detections": 37,
+        "total_predictions": 116,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.17547330900015368
+      },
+      {
+        "scene": "scene-0916",
+        "sample_token": "b4ff30109dd14c89b24789dc5713cf8c",
+        "retention": 0.1,
+        "seed": 42,
+        "input_points": 271622,
+        "retained_points": 27162,
+        "model_input_points": 23537,
+        "detections": 22,
+        "total_predictions": 107,
+        "confidence_threshold": 0.3,
+        "inference_time_s": 0.13782604000016363
+      }
+    ]
+  }
+}

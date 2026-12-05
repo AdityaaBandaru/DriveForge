@@ -1,0 +1,113 @@
+{
+  "format": 1,
+  "geometry": {
+    "voxel": 0.8,
+    "max_anchors": 8192,
+    "radii": [
+      0.8,
+      2.4
+    ],
+    "neighbors": [
+      16,
+      32
+    ],
+    "anchor_chunk": 512,
+    "query_chunk": 16384
+  },
+  "seed": 42,
+  "epochs": 3,
+  "train_scenes": [
+    "scene-0061",
+    "scene-0553",
+    "scene-0655",
+    "scene-0757",
+    "scene-0796",
+    "scene-1077",
+    "scene-1094",
+    "scene-1100"
+  ],
+  "heldout_scenes": [
+    "scene-0103",
+    "scene-0916"
+  ],
+  "sample_tokens": [
+    "2ff86dc19c4644a1a88ce5ba848f56e5",
+    "4711bcd34644420da8bc77163431888e",
+    "88449a5cb1644a199c1c11f6ac034867",
+    "a7acb150914b40bdad9a2dc4e657cbf9",
+    "b73152cab88f49d9ba195da81fde1809",
+    "e0845f5322254dafadbbed75aaa07969",
+    "31812a5e8d514b5f8d2fbc50fc007475",
+    "37535cd306954669a2b21578573b93e3",
+    "3a064c48e47b489a8b442b8081f877b6",
+    "47188ae2bc8c4faf83c909b135701176",
+    "59bd7a9fae8a45bcb76f1847cf09e000",
+    "ac452a60e8b34a7080c938c904b23057",
+    "0402e40724984f3b833496067d46c771",
+    "447c96d132e9494e8b03050e8dcae124",
+    "521cde13efcc4f7cb5f93db99cce30f4",
+    "96d915e8b7e44bacba3c78e76a924e5c",
+    "c9304cf98aad4ff0bb5b0cff0aab65d2",
+    "ff007cb7b78443e6887401d694f0d369",
+    "3d9b4a27209e4624b491f48144be21d6",
+    "73ccc9c10a3547849b8ff130d50bac98",
+    "73e2b7fb98ef41aface277a968d65941",
+    "8c0372d87281421aba897bec0084d0da",
+    "af8c2d8187aa463eab3cccbd6abc1573",
+    "f3e7e088082d4aabb9a3bf504d4ac904",
+    "225aa2795d63442ebc496cd0c49d3bdb",
+    "26e594c412e84bdda76e344933fe305a",
+    "a51146d2b181450292623ec03ade9f03",
+    "b2f333255d574bebb6f170beaab6a824",
+    "bc0040070bcc4233a057bb293f5f6444",
+    "be1494c7762c43ca88010f366997a586",
+    "083240c8c70b44e4ac6fc7f267b1518f",
+    "29796060110c4163b07f06eff4af0753",
+    "4cd162f9083b47d0acd83129a6539c01",
+    "a401b5ee030547ab8678a563f13b4731",
+    "e10f8dcb73e646af840d9955a70a63d5",
+    "e8b1863300964b2481fee312496d06d8",
+    "07c29094cb6144aa889c16c52f762d79",
+    "3b594af1b130490989536590345c9dc9",
+    "648fe1aeca944fb793b334cb6ee01854",
+    "95c0a92d52584756832ec795d346e296",
+    "a5c0ec90615e42818962e4e002de0cef",
+    "b085cc54b9c6437db176033620d00529",
+    "0a3abc33048d46f9bd78151d1df4b004",
+    "134ae8a8f5c340f9894a414fc0966af4",
+    "2c77ee386aa0444aaf27140fe6cc8364",
+    "8cc06390249d4895b5b9b860f0952f24",
+    "b4c279e61abf49bd871ff2ec4b13e115",
+    "c631b61375a642b6b110f5bd5543ef7a"
+  ],
+  "per_scene": 6,
+  "queries": 8192,
+  "lr": 0.001,
+  "supervision": "keyframe_box_membership",
+  "device": "cpu",
+  "python": "3.13.9",
+  "numpy": "2.2.6",
+  "scipy": "1.16.3",
+  "torch": "2.9.1",
+  "losses": [
+    {
+      "epoch": 1,
+      "mean_bce": 1.1054221640030544,
+      "positive_rows": 35237,
+      "supervised_rows": 393216
+    },
+    {
+      "epoch": 2,
+      "mean_bce": 1.0928447892268498,
+      "positive_rows": 35370,
+      "supervised_rows": 393216
+    },
+    {
+      "epoch": 3,
+      "mean_bce": 1.0651052209238212,
+      "positive_rows": 35339,
+      "supervised_rows": 393216
+    }
+  ],
+  "checkpoint_sha256": "2dba1b99177f89e685643dd5dd8d7a7b89a9deda0f344074e72f206f3659b47f"
+}
