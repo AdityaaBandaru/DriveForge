@@ -54,8 +54,11 @@ def test_stage11_ap_from_match_tables():
     truth = pd.read_csv(folder / "evaluation/ground_truth_matches.csv.gz")
     ap = headroom.seed_mean_ap(pred, truth)
     saved = pd.read_csv(folder / "ap.csv")
+    # Exact with pandas 3.1; pandas 2.2 (Colab) sums the seed means differently and
+    # can differ in the last bit, so allow rtol=1e-12 (approved by Adi 2026-12-05).
     pd.testing.assert_frame_equal(ap[["config", "label", "threshold", "ap", "seeds"]],
-                                  saved[["config", "label", "threshold", "ap", "seeds"]], check_exact=True)
+                                  saved[["config", "label", "threshold", "ap", "seeds"]],
+                                  check_exact=False, rtol=1e-12, atol=0)
     assert truth[truth.method == "full"].token.nunique() == 158
 
 
